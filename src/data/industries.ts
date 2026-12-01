@@ -1,4 +1,13 @@
 import type { FaqItem } from '../components/Faq.astro';
+import { answerRadius } from './answerradius';
+
+/** The AnswerRadius add-on callout, worded for each type of business. */
+const answerRadiusAddon = (title: string, intro: string) => ({
+  title,
+  desc: `${intro} AnswerRadius answers your business line 24/7 in English and Spanish, takes a message, and sends you every call by text and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
+  href: answerRadius.url,
+  linkLabel: 'Visit answerradius.io',
+});
 
 export interface Industry {
   slug: string;
@@ -34,7 +43,7 @@ export interface Industry {
   caseStudies: { name: string; summary: string; result?: string; href?: string }[];
   faqs: FaqItem[];
   /** Optional add-on callout. */
-  addon?: { title: string; desc: string; href: string; linkLabel: string };
+  addons?: { title: string; desc: string; href: string; linkLabel: string; proofHref?: string; proofLabel?: string }[];
 }
 
 export const industries: Record<string, Industry> = {
@@ -82,12 +91,22 @@ export const industries: Record<string, Industry> = {
     ],
     projectSlugs: ['tristorm', 'no-limit-roofing', 'jh-claims'],
     caseStudies: [],
-    addon: {
-      title: 'Optional add-on for field-service crews: RankRadius',
-      desc: 'RankRadius turns the jobs your crew already completes into neighborhood-level proof published on your own website, paired with your Google reviews.',
-      href: 'https://rankradius.io',
-      linkLabel: 'Visit rankradius.io',
-    },
+    addons: [
+      {
+        title: 'Optional add-on for crews that miss calls: AnswerRadius',
+        desc: `AnswerRadius is an AI receptionist that answers your business line 24/7 in English and Spanish, takes messages, connects real emergencies to your phone, and sends you every lead by text and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
+        href: 'https://answerradius.io',
+        linkLabel: 'Visit answerradius.io',
+      },
+      {
+        title: 'Optional add-on for field-service crews: RankRadius',
+        desc: 'RankRadius turns the jobs your crew already completes into neighborhood-level proof published on your own website, paired with your Google reviews.',
+        href: 'https://rankradius.io',
+        linkLabel: 'Visit rankradius.io',
+        proofHref: 'https://tristormrestoration.com/recent-projects',
+        proofLabel: 'See it live on TriStorm Restoration',
+      },
+    ],
     faqs: [
       {
         q: 'How is a contractor website priced?',
@@ -165,6 +184,12 @@ export const industries: Record<string, Industry> = {
     note: 'Every restaurant website is quoted around your scope after a free consultation—whether you need a simple menu-and-hours starter site or a custom build with a easy-to-update content editor.',
     projectSlugs: ['review-responder'],
     caseStudies: [],
+    addons: [
+      answerRadiusAddon(
+        'Optional add-on for busy restaurants: AnswerRadius',
+        'When the dining room is full, the phone goes unanswered and callers move on.',
+      ),
+    ],
     faqs: [
       {
         q: 'How is a restaurant website priced?',
@@ -237,6 +262,12 @@ export const industries: Record<string, Industry> = {
     ],
     projectSlugs: ['jh-claims', 'tristorm', 'hsc-portal'],
     caseStudies: [],
+    addons: [
+      answerRadiusAddon(
+        'Optional add-on for owners who can’t always pick up: AnswerRadius',
+        'Calls come in while you’re with a customer, on a job, or closed for the day.',
+      ),
+    ],
     faqs: [
       {
         q: 'What types of small businesses in Michiana do you work with?',

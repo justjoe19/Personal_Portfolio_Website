@@ -1,0 +1,52 @@
+---
+import { projects } from '../data/projects';
+
+interface Props {
+	/** Wrap the strip in its own section (used when it is not inside the case studies section). */
+	standalone?: boolean;
+}
+
+const { standalone = false } = Astro.props;
+const softwareProjects = projects.filter((p) => p.kind === 'Software');
+---
+
+{softwareProjects.length > 0 && (
+	standalone ? (
+		<section class="relative -mt-12 pb-24 sm:-mt-16 sm:pb-32" aria-label="Software and local tools">
+			<div class="container-x">
+				<div class="reveal rounded-3xl border border-line bg-sand/60 p-6 sm:p-8">
+					<div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+						<div>
+							<p class="eyebrow">Software &amp; Local Tools</p>
+							<h3 class="mt-2 text-xl font-semibold tracking-tight text-ink">
+								Need more than a standard website? I also build custom web software and AI tools.
+							</h3>
+						</div>
+						<a href="/portfolio" class="link-arrow text-sm shrink-0">
+							See all {projects.length} projects <span aria-hidden="true">→</span>
+						</a>
+					</div>
+
+					<div class="mt-6 grid gap-4 md:grid-cols-2">
+						{softwareProjects.map((sp) => (
+							<a href={sp.slug === 'review-responder' ? '/review-responder' : `/portfolio#${sp.slug}`} class="spotlight card group flex flex-col justify-between p-5">
+								<div>
+									<div class="flex items-center justify-between gap-2">
+										<span class="text-[0.66rem] uppercase tracking-[0.14em] text-accent">{sp.sector}</span>
+										<span class="text-[0.65rem] text-muted">{sp.kind}</span>
+									</div>
+									<h4 class="mt-2 text-lg font-semibold text-ink group-hover:text-sky">{sp.name}</h4>
+									<p class="mt-1.5 text-sm leading-relaxed text-body">{sp.summary}</p>
+								</div>
+								<span class="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-ink">
+									{sp.slug === 'review-responder' ? 'Try the free AI tool' : 'Explore project'}
+									<span class="transition-transform group-hover:translate-x-0.5" aria-hidden="true">→</span>
+								</span>
+							</a>
+						))}
+					</div>
+				</div>
+			</div>
+		</section>
+	) : null
+)}

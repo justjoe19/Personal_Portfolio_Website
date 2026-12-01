@@ -169,6 +169,34 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: 'answerradius',
+    name: 'AnswerRadius',
+    kind: 'Product',
+    sector: 'AI phone answering for small businesses',
+    locationTag: 'Michiana Dev Software Platform',
+    outcomePill: '24/7 Call Answering',
+    summary:
+      'An AI receptionist I designed, built, and operate that answers a small business’s phone around the clock, sends the real leads to the owner, and connects emergencies live.',
+    challenge:
+      'Small businesses lose jobs every time a call goes to voicemail, especially after hours or while the owner is on a job. Callers rarely leave a message, and they usually call the next company on the list.',
+    solution:
+      'AnswerRadius answers the business’s existing phone number on the first ring in English and Spanish, asks the questions the owner would ask, and texts and emails the details of each real lead. True emergencies are connected live to the owner’s phone, and robocalls and sales pitches are ended politely.',
+    highlights: [
+      'Answers every call day or night, in English and Spanish',
+      'Real emergencies are connected live to the owner’s phone with a short briefing',
+      'Leads arrive as a text and an email, and can be added to the business’s CRM',
+      'A public demo line anyone can call to hear it before signing up',
+    ],
+    stack: ['AI Phone Answering', 'Emergency Call Transfer', 'English & Spanish', 'Lead Alerts by Text & Email'],
+    image: '/assets/work/answerradius.webp',
+    width: 1600,
+    height: 1000,
+    href: 'https://answerradius.io',
+    linkLabel: 'Visit answerradius.io',
+    external: true,
+    featured: true,
+  },
+  {
     slug: 'rankradius',
     name: 'RankRadius',
     kind: 'Product',

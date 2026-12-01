@@ -6,6 +6,7 @@ const SERVICES = [
   'Simple starter website (starting at $500)',
   'Business website + Google profile setup',
   'Custom website or software (ordering, booking, portals)',
+  'AI phone answering (AnswerRadius)',
   'Not sure yet',
 ] as const;
 

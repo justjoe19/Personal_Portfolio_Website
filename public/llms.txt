@@ -15,7 +15,7 @@
 - **Business Website + Local Launch (Most Popular):** Full custom 5–8+ page mobile-first website with dedicated service/town pages, Google Analytics & Search Console setup, local SEO and JSON-LD schema, plus one-time Google Business Profile setup and handoff (categories, services, areas, hours, photos, NAP consistency, review-request link, walkthrough, and written owner guide). Never a monthly SEO retainer.
 - **Custom Websites & Software:** Self-editable CMS websites, restaurant menus & online ordering, booking systems, client/staff portals, and custom web applications / SaaS. Quoted upfront after a free consultation.
 - **Website Hosting & Maintenance ($100/month, Optional):** SSL certificate, regular backups, and up to 1 hour per month of minor content updates handled directly by Joe.
-- **Add-Ons:** Additional service or location pages, standalone one-time Google Business Profile setup & handoff ($350 one-time), and RankRadius (automated neighborhood local SEO software for field-service businesses at `https://rankradius.io`).
+- **Add-Ons:** Additional service or location pages, standalone one-time Google Business Profile setup & handoff ($350 one-time), AnswerRadius (AI phone answering at `https://answerradius.io`), and RankRadius (automated neighborhood local SEO software for field-service businesses at `https://rankradius.io`).
 
 ## Who We Serve
 - **Contractors & Home Services:** Roofing, storm/fire/water restoration, HVAC, plumbing, electrical, remodeling, landscaping (`https://michiana.dev/contractors`)
@@ -27,6 +27,7 @@
 - **JH Claims Solution (`https://jhclaim.com`):** Credibility-first website for a multi-state public insurance adjusting firm.
 - **No Limit Roofing (`https://nolimitroofingin.com`):** Lead-focused roofing website covering five Northern Indiana and Southwest Michigan counties.
 - **Sebas Pros Lawn Care (`https://sebaspros.com`):** Bilingual (English/Spanish) one-page website for a new Michiana lawn care and leaf cleanup business.
+- **AnswerRadius (`https://answerradius.io`):** AI receptionist built and operated by Joe Hollenbach that answers a business's calls 24/7 in English and Spanish, takes messages, connects emergencies, and sends each call's details by text and email. $300/month with 400 minutes included, one-time $500 setup, first week free. Public demo line: (574) 406-1554 (U.S. callers).
 - **RankRadius (`https://rankradius.io`):** Local SEO SaaS platform built and operated by Joe Hollenbach that turns completed field-service jobs into neighborhood website content.
 - **HSC Portal:** Full-stack healthcare appointment scheduling platform with role-based portals for patients, doctors, and administrators.
 - **AI Review Responder (`https://michiana.dev/review-responder`):** Free interactive AI tool for local business owners to generate polished replies to customer reviews.

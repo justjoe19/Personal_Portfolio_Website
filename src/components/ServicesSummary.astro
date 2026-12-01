@@ -1,4 +1,5 @@
 ---
+import { answerRadius } from '../data/answerradius';
 const items = [
 	{
 		num: '01',
@@ -28,6 +29,14 @@ const items = [
 		desc: 'Fast, secure hosting with SSL, regular backups, and up to one hour per month of content updates handled directly by me.',
 		href: '/services#hosting-maintenance',
 	},
+	{
+		num: '05',
+		title: 'AI phone answering',
+		price: answerRadius.perMonth,
+		desc: 'AnswerRadius answers your business calls 24/7, takes messages, and reaches you right away for emergencies. First week free.',
+		href: 'https://answerradius.io',
+		external: true,
+	},
 ];
 ---
 
@@ -46,10 +55,10 @@ const items = [
 			<a href="/services" class="btn-ghost self-start sm:self-auto">All services &amp; details <span aria-hidden="true">→</span></a>
 		</div>
 
-		<ul class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+		<ul class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 			{items.map((i) => (
 				<li>
-					<a href={i.href} class="spotlight card reveal group flex h-full flex-col p-6">
+					<a href={i.href} {...(i.external ? { target: '_blank', rel: 'noopener' } : {})} class="spotlight card reveal group flex h-full flex-col p-6">
 						<div class="flex items-center justify-between gap-2">
 							<span class="text-xs text-muted">{i.num}</span>
 							<span class="rounded-full border border-line bg-sand px-2.5 py-0.5 text-[0.68rem] font-medium text-accent">{i.price}</span>

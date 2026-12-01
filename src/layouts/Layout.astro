@@ -1,5 +1,6 @@
 ---
 import { areaServed } from '../data/areas';
+import { answerRadius } from '../data/answerradius';
 import { srcsetFor } from '../lib/images';
 import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '@fontsource/instrument-serif/latin-400-italic.css';
@@ -74,6 +75,7 @@ const businessSchema = {
 	"description": "Local web design and software engineering studio in Mishawaka, Indiana building fast, custom websites and software solutions for small businesses, contractors, restaurants, and professional firms across South Bend, Elkhart, Granger, Niles, and Michiana.",
 	"slogan": "Custom websites and software for Michiana small businesses, built by a local engineer you work with directly.",
 	"knowsAbout": [
+		"AI phone answering",
 		"Web design",
 		"Small business websites",
 		"Local SEO",
@@ -104,16 +106,30 @@ const businessSchema = {
 				"@type": "Offer",
 				"itemOffered": { "@type": "Service", "name": "Website Hosting & Maintenance", "description": "Optional $100/month hosting with SSL, regular backups, and up to 1 hour per month of minor updates." },
 				"priceSpecification": { "@type": "UnitPriceSpecification", "price": "100", "priceCurrency": "USD", "unitText": "MONTH" }
+			},
+			{
+				"@type": "Offer",
+				"itemOffered": { "@type": "Service", "name": "AnswerRadius AI Phone Answering", "description": answerRadius.offerDescription },
+				"priceSpecification": { "@type": "UnitPriceSpecification", "price": String(answerRadius.monthlyPrice), "priceCurrency": "USD", "unitText": "MONTH" }
 			}
 		]
 	},
-	"owns": {
-		"@type": "SoftwareApplication",
-		"name": "RankRadius",
-		"url": "https://rankradius.io",
-		"applicationCategory": "BusinessApplication",
-		"operatingSystem": "Web"
-	}
+	"owns": [
+		{
+			"@type": "SoftwareApplication",
+			"name": "AnswerRadius",
+			"url": "https://answerradius.io",
+			"applicationCategory": "BusinessApplication",
+			"operatingSystem": "Web"
+		},
+		{
+			"@type": "SoftwareApplication",
+			"name": "RankRadius",
+			"url": "https://rankradius.io",
+			"applicationCategory": "BusinessApplication",
+			"operatingSystem": "Web"
+		}
+	]
 };
 ---
 

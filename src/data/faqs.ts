@@ -1,5 +1,6 @@
 import type { FaqItem } from '../components/Faq.astro';
 import { areaList } from './areas';
+import { answerRadius } from './answerradius';
 
 export const faqSchema = (faqs: FaqItem[]) => ({
   '@context': 'https://schema.org',
@@ -15,6 +16,17 @@ export const gbpFaq: FaqItem = {
   q: 'Do you manage my Google Business Profile monthly after setup?',
   a: 'No—and that saves you a monthly agency retainer. I set up and optimize your Google Business Profile once (included in Business Website + Local Launch, or $350 one-time on its own), align it with your new website, and hand it over with a walkthrough and written guide so you own and run it yourself.',
 };
+
+export const answerRadiusFaqs: FaqItem[] = [
+  {
+    q: 'What is AnswerRadius?',
+    a: `AnswerRadius is an AI receptionist I built and run for small businesses, available as an optional add-on. It answers your business line 24/7 in English and Spanish, takes messages from new customers, connects real emergencies to your phone, ends robocalls and sales pitches, and sends you the details of every call by text and email. You can hear it yourself by calling the demo line at ${answerRadius.demoPhone}, or learn more at answerradius.io.`,
+  },
+  {
+    q: 'How much does AnswerRadius cost?',
+    a: answerRadius.costAnswer,
+  },
+];
 
 export const ownershipFaq: FaqItem = {
   q: 'Will I own my website and domain?',
@@ -40,6 +52,7 @@ export const servicesFaqs: FaqItem[] = [
     a: 'Yes. I host the websites I build for businesses in Mishawaka, South Bend, Elkhart, and across Michiana, at $100/month—handling SSL security, backups, and up to an hour of monthly content updates.',
   },
   gbpFaq,
+  ...answerRadiusFaqs,
   {
     q: 'What is RankRadius?',
     a: 'RankRadius is a local SEO platform I built and operate for field-service businesses, available as an optional add-on. It pulls completed jobs from a company’s CRM, uses AI to turn short field notes into neighborhood-specific write-ups, matches them with Google reviews, and publishes them through a widget on the company’s own website. Learn more at rankradius.io.',
@@ -106,6 +119,12 @@ export const faqCategories: FaqCategory[] = [
         a: 'If you prefer hands-off updates, my optional $100/month hosting and maintenance plan includes up to one hour per month of text, photo, menu, or hours updates handled directly by me. If your team needs to edit menus, specials, or pages frequently on your own, I can build an easy-to-update content editor into your site.',
       },
     ],
+  },
+  {
+    id: 'phone-answering',
+    eyebrow: 'AI Phone Answering',
+    title: 'AnswerRadius: an AI receptionist for your calls',
+    faqs: answerRadiusFaqs,
   },
   {
     id: 'local-seo-ai',

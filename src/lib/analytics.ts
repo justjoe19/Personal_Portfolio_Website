@@ -1,3 +1,5 @@
+import { answerRadius } from '../data/answerradius';
+
 // Google Analytics 4. Loads only on the live site (never on localhost or Netlify previews),
 // after the page has finished loading, so it stays out of the way of performance.
 const MEASUREMENT_ID = 'G-Y3748834QM';
@@ -44,7 +46,10 @@ export function initAnalytics(): void {
   document.addEventListener('click', (e) => {
     const a = (e.target as Element | null)?.closest?.('a');
     const href = a?.getAttribute('href') ?? '';
-    if (href.startsWith('tel:')) track('click_to_call', { page_path: window.location.pathname });
+    if (href.startsWith('tel:')) {
+      track('click_to_call', { page_path: window.location.pathname });
+      if (href === answerRadius.demoTel) track('click_demo_line', { page_path: window.location.pathname });
+    } else if (href.startsWith(answerRadius.url)) track('click_answerradius_site', { page_path: window.location.pathname });
     else if (href.startsWith('mailto:')) track('click_email', { page_path: window.location.pathname });
   });
 }

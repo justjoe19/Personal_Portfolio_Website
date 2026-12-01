@@ -1,6 +1,7 @@
 ---
 import Logo from './Logo';
 import { cityPages } from '../data/areas';
+import { answerRadius } from '../data/answerradius';
 
 const year = new Date().getFullYear();
 
@@ -13,6 +14,7 @@ const columns = [
 			{ label: 'Google Business Profile setup', href: '/services#google-business-profile' },
 			{ label: 'Custom websites & software', href: '/services#software' },
 			{ label: 'Hosting & maintenance ($100/mo)', href: '/services#hosting-maintenance' },
+			{ label: `AI phone answering (${answerRadius.perMo})`, href: '/services#answerradius' },
 			{ label: 'Packages & scope', href: '/services#pricing' },
 		],
 	},
@@ -22,6 +24,7 @@ const columns = [
 			{ label: 'Contractors & home services', href: '/contractors' },
 			{ label: 'Restaurants & hospitality', href: '/restaurants' },
 			{ label: 'Small businesses & B2B', href: '/small-business' },
+			{ label: 'AnswerRadius (AI phone answering) ↗', href: 'https://answerradius.io', external: true },
 			{ label: 'RankRadius (field-service SEO) ↗', href: 'https://rankradius.io', external: true },
 			{ label: 'Free AI Review Responder', href: '/review-responder' },
 		],

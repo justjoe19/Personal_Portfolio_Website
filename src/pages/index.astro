@@ -5,6 +5,8 @@ import Hero from '../components/Hero.astro';
 import WhoIWorkWith from '../components/WhoIWorkWith.astro';
 import CaseStudies from '../components/CaseStudies.astro';
 import RankRadiusSpotlight from '../components/RankRadiusSpotlight.astro';
+import AnswerRadiusSpotlight from '../components/AnswerRadiusSpotlight.astro';
+import SoftwareStrip from '../components/SoftwareStrip.astro';
 import WhyCustom from '../components/WhyCustom.astro';
 import ServicesSummary from '../components/ServicesSummary.astro';
 import AboutTeaser from '../components/AboutTeaser.astro';
@@ -27,8 +29,10 @@ import Footer from '../components/Footer.astro';
 	<main id="main-content">
 		<Hero />
 		<WhoIWorkWith />
-		<CaseStudies />
+		<CaseStudies showSoftwareStrip={false} />
+		<AnswerRadiusSpotlight />
 		<RankRadiusSpotlight />
+		<SoftwareStrip standalone />
 		<WhyCustom />
 		<ServicesSummary />
 		<AboutTeaser />

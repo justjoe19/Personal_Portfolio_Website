@@ -22,6 +22,9 @@ Every code change must consider its impact on search visibility and user convers
 - **Secondary CTA:** Blog engagement and service exploration.
 - **Lead Capture:** All forms must utilize Netlify Forms for serverless handling.
 
+### Product order
+Always show AnswerRadius above or before RankRadius, on every page, list, menu, FAQ, structured-data block and text file (owner's rule, Dec 1, 2026: AnswerRadius is expected to be the more popular product).
+
 ### Tone & Voice
 - **Professional but Approachable:** Plain-spoken local developer you work directly with (Michiana), backed by real engineering skill.
 - **Performance-First:** Fast, custom sites that bring in calls and customers. Do not market the site's own tech (WebGL, OKLCH, etc.) to visitors, and do not describe ongoing SEO or monthly marketing services.
@@ -42,7 +45,7 @@ Every code change must consider its impact on search visibility and user convers
 - **Islands Architecture:** Keep `client:load` to a minimum; prefer `client:visible` or static Astro components for content.
 
 ### Styling Conventions
-- **Theme:** Adhere to the brand palette defined in `src/index.css` (dark, product-grade aesthetic: OKLCH tokens, Geist + Geist Mono, Instrument Serif italic accents; utilities like `spotlight`, `glow-border`, `reveal`, `tilt-in` in `index.css`). Keep the site's own effects running, but don't market them to visitors (no WebGL/OKLCH/etc. copy). Pricing is packages (Website from $2,500, Website + Local Launch from $3,000, Custom quoted) with add-ons; never describe ongoing SEO or monthly marketing services. The Google Business Profile service is one-time setup and handoff only.
+- **Theme:** Adhere to the brand palette defined in `src/index.css` (dark, product-grade aesthetic: OKLCH tokens, Geist + Geist Mono, Instrument Serif italic accents; utilities like `spotlight`, `glow-border`, `reveal`, `tilt-in` in `index.css`). Keep the site's own effects running, but don't market them to visitors (no WebGL/OKLCH/etc. copy). Pricing is packages (Simple Starter Site starting at $500, Business Website + Local Launch quoted around scope, Custom quoted) with add-ons (Google Business Profile $350 one-time, hosting $100/month, AnswerRadius AI phone answering at $300/month, and RankRadius); never describe ongoing SEO or monthly marketing services. AnswerRadius is a phone-answering product, not marketing: describe it only with the facts on answerradius.io (400 minutes included, $500 setup, first week free) and keep the demo line number in one place per page. The Google Business Profile service is one-time setup and handoff only.
 - **Responsive:** Mobile-first is non-negotiable. Test all components at 320px width.
 
 ---
