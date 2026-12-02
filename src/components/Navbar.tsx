@@ -86,7 +86,7 @@ export default function Navbar() {
           </span>
         </a>
 
-        <ul className="hidden items-center gap-0.5 lg:flex">
+        <ul className="hidden items-center gap-0.5 whitespace-nowrap xl:flex">
           {LINKS.map((link) => (
             <li key={link.href}>
               <a
@@ -136,7 +136,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <a
             href="tel:+15742138502"
-            className="hidden text-[0.84rem] font-semibold text-body hover:text-ink xl:inline-block"
+            className="hidden text-[0.84rem] font-semibold text-body hover:text-ink min-[1400px]:inline-block"
           >
             (574) 213-8502
           </a>
@@ -145,7 +145,7 @@ export default function Navbar() {
           </a>
           <button
             type="button"
-            className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] lg:hidden"
+            className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] xl:hidden"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={isOpen}
@@ -159,7 +159,7 @@ export default function Navbar() {
       </nav>
 
       {isOpen && (
-        <div id="mobile-menu" className="fixed inset-x-3 top-20 bottom-3 overflow-y-auto rounded-3xl border border-line-strong bg-surface/95 p-6 backdrop-blur-xl lg:hidden">
+        <div id="mobile-menu" className="fixed inset-x-3 top-20 bottom-3 overflow-y-auto rounded-3xl border border-line-strong bg-surface/95 p-6 backdrop-blur-xl xl:hidden">
           <ul className="flex flex-col">
             {LINKS.map((link) => (
               <li key={link.href} className="border-b border-line">
