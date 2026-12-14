@@ -3,6 +3,7 @@ title: "What a Missed Call Really Costs a Local Business (and What to Do About I
 seoTitle: "What a Missed Call Costs a Local Business"
 pubDate: 2026-12-01T09:00:00.000-05:00
 description: "Missed calls quietly cost Michiana contractors, restaurants, and shops real jobs. Here is how to estimate what yours cost and four ways to stop losing them."
+tags: [calls, leads]
 ---
 If you run a roofing crew, a plumbing company, a restaurant, or a repair shop in South Bend, Mishawaka, or Elkhart, you already know the problem. The phone rings while you're on a ladder, under a sink, or in the middle of the dinner rush, and you can't pick up.
 

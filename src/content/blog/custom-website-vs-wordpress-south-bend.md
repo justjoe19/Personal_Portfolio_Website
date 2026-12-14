@@ -6,6 +6,7 @@ updatedDate: 2026-09-26T09:00:00.000-04:00
 description: "WordPress, a site builder, or a custom website? An honest comparison of cost, speed, security, and upkeep for South Bend and Mishawaka businesses."
 heroImage: /assets/gemini_generated_image_y0k4r3y0k4r3y0k4.webp
 heroImageAlt: A laptop on an office desk showing React code next to a live website preview reading "Premium Web Experiences," beside a Michiana.dev custom React solutions desk sign
+tags: [wordpress, platform, speed, security]
 ---
 If you run a small business in South Bend, Mishawaka, or Elkhart and you're planning a new website, the first real decision isn't the color scheme. It's the platform. That choice determines how fast your site loads, how much upkeep it needs, how well it can rank in local search, and what it will cost you over the next five years.
 

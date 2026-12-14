@@ -117,6 +117,7 @@ const businessSchema = {
 	"owns": [
 		{
 			"@type": "SoftwareApplication",
+			"@id": "https://michiana.dev/#answerradius",
 			"name": "AnswerRadius",
 			"url": "https://answerradius.io",
 			"applicationCategory": "BusinessApplication",
@@ -124,6 +125,7 @@ const businessSchema = {
 		},
 		{
 			"@type": "SoftwareApplication",
+			"@id": "https://michiana.dev/#rankradius",
 			"name": "RankRadius",
 			"url": "https://rankradius.io",
 			"applicationCategory": "BusinessApplication",
@@ -146,6 +148,7 @@ const businessSchema = {
 		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 		<link rel="manifest" href="/site.webmanifest" />
 		<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM & AI Search Context" />
+		<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="Michiana Dev Blog" />
 		<meta name="generator" content={Astro.generator} />
 		
 		<!-- Fonts: self-hosted; preload the two faces used above the fold -->
@@ -164,7 +167,6 @@ const businessSchema = {
 
 		<title>{title}</title>
 		<meta name="description" content={description} />
-		<meta name="keywords" content="Web Developer Mishawaka, Web Design South Bend, Michiana Web Design, Small Business Website Design Indiana, Website for Contractors, Restaurant Website Design, Web Design Elkhart IN, Web Design Granger IN, Web Design Niles MI, Google Business Profile Setup, Custom Software Development Michiana" />
 		<meta name="geo.region" content="US-IN" />
 		<meta name="geo.placename" content="Mishawaka, Indiana" />
 		<meta name="geo.position" content="41.6611;-86.1706" />

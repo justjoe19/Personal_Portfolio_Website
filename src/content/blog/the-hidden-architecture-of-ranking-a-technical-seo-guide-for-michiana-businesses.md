@@ -6,6 +6,7 @@ updatedDate: 2026-09-26T09:00:00.000-04:00
 description: "A practical technical SEO checklist for local business websites: crawling, page structure, schema, speed, and mobile, explained in plain English."
 heroImage: /assets/img_1349.webp
 heroImageAlt: "A laptop showing a draft blog post titled \"The Hidden Architecture of Ranking: Why Technical SEO is the New Standard in Michiana\""
+tags: [seo, speed, platform]
 ---
 You can write the best service pages in South Bend, but if Google can't crawl them, understand them, or load them quickly on a phone, they won't rank. That behind-the-scenes foundation is called **technical SEO**.
 

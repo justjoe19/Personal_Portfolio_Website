@@ -129,7 +129,7 @@ export const cityPages: CityLandingPage[] = [
     geo: { latitude: 41.6764, longitude: -86.2520 },
     wikiUrl: 'https://en.wikipedia.org/wiki/South_Bend,_Indiana',
     distanceNote: '10 minutes from Downtown South Bend & Eddy Street',
-    seoTitle: 'Web Design South Bend, IN | Custom Small Business Websites | Michiana Dev',
+    seoTitle: 'Web Design South Bend, IN | Custom Websites | Michiana Dev',
     metaDescription:
       'Custom web design and software development for South Bend, IN small businesses. Fast, mobile-first websites—from simple starter sites to full custom builds—by a local Michiana engineer.',
     eyebrow: 'South Bend, Indiana · Local Web Studio',
@@ -189,7 +189,7 @@ export const cityPages: CityLandingPage[] = [
     geo: { latitude: 41.6820, longitude: -85.9767 },
     wikiUrl: 'https://en.wikipedia.org/wiki/Elkhart,_Indiana',
     distanceNote: '20 minutes east along US-20 / IN-120',
-    seoTitle: 'Web Design Elkhart, IN | Small Business & Contractor Websites | Michiana Dev',
+    seoTitle: 'Web Design Elkhart, IN | Custom Websites | Michiana Dev',
     metaDescription:
       'Custom websites and software for Elkhart, Indiana (46514–46517) small businesses, contractors, manufacturers, and restaurants. Built locally for your budget.',
     eyebrow: 'Elkhart, Indiana · Elkhart County (46514–46517)',
@@ -249,7 +249,7 @@ export const cityPages: CityLandingPage[] = [
     geo: { latitude: 41.7534, longitude: -86.1108 },
     wikiUrl: 'https://en.wikipedia.org/wiki/Granger,_Indiana',
     distanceNote: '10 minutes north of our Mishawaka studio',
-    seoTitle: 'Web Design Granger, IN | Custom Small Business Websites | Michiana Dev',
+    seoTitle: 'Web Design Granger, IN | Custom Websites | Michiana Dev',
     metaDescription:
       'Custom website design for Granger, Indiana (46530) small businesses, home-service contractors, medical/professional practices, and restaurants for your budget.',
     eyebrow: 'Granger, Indiana · St. Joseph County (46530)',
@@ -309,7 +309,7 @@ export const cityPages: CityLandingPage[] = [
     geo: { latitude: 41.5823, longitude: -85.8344 },
     wikiUrl: 'https://en.wikipedia.org/wiki/Goshen,_Indiana',
     distanceNote: '30 minutes southeast in Elkhart County',
-    seoTitle: 'Web Design Goshen, IN | Small Business & Contractor Websites | Michiana Dev',
+    seoTitle: 'Web Design Goshen, IN | Custom Websites | Michiana Dev',
     metaDescription:
       'Custom websites and software for Goshen, Indiana (46526, 46528) small businesses, contractors, restaurants, and local shops. Built in Michiana for your budget.',
     eyebrow: 'Goshen, Indiana · Elkhart County (46526–46528)',
@@ -369,7 +369,7 @@ export const cityPages: CityLandingPage[] = [
     geo: { latitude: 41.8298, longitude: -86.2542 },
     wikiUrl: 'https://en.wikipedia.org/wiki/Niles,_Michigan',
     distanceNote: '20 minutes north across the Michigan state line',
-    seoTitle: 'Web Design Niles, MI | Southwest Michigan Websites | Michiana Dev',
+    seoTitle: 'Web Design Niles, MI | SW Michigan Websites | Michiana Dev',
     metaDescription:
       'Custom web design and software for Niles, Michigan (49120) and Southwest Michigan small businesses, contractors, and restaurants for your budget.',
     eyebrow: 'Niles, Michigan · Southwest Michigan (49120)',

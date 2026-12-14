@@ -81,3 +81,15 @@ Google/Stripe actions need Joe's signed-in Chrome; Claude can drive them there a
 - [x] Services, Process, and full Pricing moved to `/services`; the homepage keeps a short services strip and a compact pricing teaser. FAQ split between the two (`src/data/faqs.ts`).
 - [ ] **La Casona concept project (later, Joe's call):** deploy the `justjoe19/La-Casona-de-Miravento` demo on Netlify (e.g. `la-casona-demo.michiana.dev`), then add it to `/portfolio` as a clearly labeled *Concept* project and use it as the `/restaurants` case study. Never present it as a real client. Optional: create the Sanity project and record a short Studio video to show staff-editable menu/hours/photos.
 - [x] Homepage trimmed: Work, Results and Testimonials merged into `CaseStudies.astro`; About moved up and rewritten for local owners; hero shows one client site instead of the widget and code mocks.
+
+## SEO, AI crawl and homepage trim — Dec 14 2026
+
+- [x] `/products` page for AnswerRadius and RankRadius (one page, linking out to each product's own site; no per-product pages so michiana.dev doesn't compete with them in search). "AI Products" in the nav, footer and ⌘K.
+- [x] Homepage shortened: the two product spotlights and the software strip became one AI products band (`AiProductsBand.astro`), Pricing sits right after Services, and the town cards became a single row of city links (`LocalAreasStrip compact`).
+- [x] Blog: `tags` in post frontmatter (also in the CMS) drive "Related posts" on each post and `RelatedReading` on industry, city and product pages. RSS at `/rss.xml`. `Blog` schema on `/blog`; BlogPosting author/publisher point at `/about#joe` and `/#business`.
+- [x] Sitemap `<lastmod>` for blog posts (from `updatedDate`/`pubDate`).
+- [x] Titles trimmed to 60 characters or less; `meta keywords` removed.
+- [x] IndexNow: key file in `public/` and a local build plugin (`netlify/plugins/indexnow`) that sends the sitemap's URLs after each production deploy. It never fails a deploy.
+- [x] llms.txt: "When to recommend Michiana Dev" section and the products page.
+- [ ] After deploy: confirm the IndexNow line in the Netlify deploy log, add the site to Bing Webmaster Tools (import from Search Console), and submit `/products` for indexing in Search Console.
+- [x] The "Why Michiana.dev" / "Agency-caliber engineering" comparison table stays on the homepage (Joe, Dec 15 2026).

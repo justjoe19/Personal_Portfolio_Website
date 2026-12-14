@@ -4,9 +4,7 @@ import Navbar from '../components/Navbar';
 import Hero from '../components/Hero.astro';
 import WhoIWorkWith from '../components/WhoIWorkWith.astro';
 import CaseStudies from '../components/CaseStudies.astro';
-import RankRadiusSpotlight from '../components/RankRadiusSpotlight.astro';
-import AnswerRadiusSpotlight from '../components/AnswerRadiusSpotlight.astro';
-import SoftwareStrip from '../components/SoftwareStrip.astro';
+import AiProductsBand from '../components/AiProductsBand.astro';
 import WhyCustom from '../components/WhyCustom.astro';
 import ServicesSummary from '../components/ServicesSummary.astro';
 import AboutTeaser from '../components/AboutTeaser.astro';
@@ -17,7 +15,7 @@ import Footer from '../components/Footer.astro';
 ---
 
 <Layout
-	title="Web Design Mishawaka & South Bend | Custom Small Business Websites | Michiana Dev"
+	title="Web Design Mishawaka & South Bend, IN | Michiana Dev"
 	ogTitle="Michiana Dev — Custom Websites & Software for Local Businesses"
 	description="Local web design and software studio in Mishawaka, IN. Fast, custom websites—from simple starter sites to full custom builds—for South Bend, Elkhart, Granger, and Michiana small businesses."
 	isHome={true}
@@ -30,14 +28,12 @@ import Footer from '../components/Footer.astro';
 		<Hero />
 		<WhoIWorkWith />
 		<CaseStudies showSoftwareStrip={false} />
-		<AnswerRadiusSpotlight />
-		<RankRadiusSpotlight />
-		<SoftwareStrip standalone />
 		<WhyCustom />
 		<ServicesSummary />
-		<AboutTeaser />
 		<Pricing compact />
-		<LocalAreasStrip />
+		<AiProductsBand />
+		<AboutTeaser />
+		<LocalAreasStrip compact />
 		<Contact client:visible />
 	</main>
 

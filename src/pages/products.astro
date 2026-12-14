@@ -1,0 +1,161 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar';
+import AnswerRadiusSpotlight from '../components/AnswerRadiusSpotlight.astro';
+import RankRadiusSpotlight from '../components/RankRadiusSpotlight.astro';
+import Faq from '../components/Faq.astro';
+import Contact from '../components/Contact';
+import Footer from '../components/Footer.astro';
+import RelatedReading from '../components/RelatedReading.astro';
+import { answerRadius } from '../data/answerradius';
+import { answerRadiusFaqs, rankRadiusFaq, faqSchema } from '../data/faqs';
+
+// One page for the software Joe builds and runs. Each product links out to its own site,
+// which is the page meant to rank for the product's name; there are no per-product pages here.
+// Order rule (GEMINI.md): AnswerRadius before RankRadius everywhere.
+
+const title = 'AI Products for Local Businesses | Michiana Dev';
+const description =
+	'AnswerRadius answers your business calls 24/7 and RankRadius drafts your Google posts and checks how you show up. AI software built and run in Mishawaka, IN.';
+const url = 'https://michiana.dev/products';
+
+const faqs = [
+	...answerRadiusFaqs,
+	rankRadiusFaq,
+	{
+		q: 'Do I need a Michiana Dev website to use AnswerRadius or RankRadius?',
+		a: 'No. Both work with the website and phone number you already have. They are sold on their own, and either can also be added to a website project.',
+	},
+	{
+		q: 'Who builds and supports these products?',
+		a: 'Joe Hollenbach, the software engineer behind Michiana Dev in Mishawaka, Indiana, built both products and runs them himself. Questions go straight to him.',
+	},
+];
+
+const schema = JSON.stringify([
+	{
+		'@context': 'https://schema.org',
+		'@type': 'CollectionPage',
+		'@id': `${url}#page`,
+		name: title,
+		description,
+		url,
+		isPartOf: { '@id': 'https://michiana.dev/#website' },
+		about: { '@id': 'https://michiana.dev/#business' },
+		mainEntity: {
+			'@type': 'ItemList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, item: { '@id': 'https://michiana.dev/#answerradius' } },
+				{ '@type': 'ListItem', position: 2, item: { '@id': 'https://michiana.dev/#rankradius' } },
+				{ '@type': 'ListItem', position: 3, item: { '@id': 'https://michiana.dev/review-responder#app' } },
+			],
+		},
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'SoftwareApplication',
+		'@id': 'https://michiana.dev/#answerradius',
+		name: 'AnswerRadius',
+		url: answerRadius.url,
+		applicationCategory: 'BusinessApplication',
+		applicationSubCategory: 'AI phone answering',
+		operatingSystem: 'Web',
+		description:
+			'AI receptionist that answers a business phone line 24/7 in English and Spanish, takes messages, connects real emergencies to the owner, ends robocalls, and sends each call by text and email.',
+		offers: {
+			'@type': 'Offer',
+			price: String(answerRadius.monthlyPrice),
+			priceCurrency: 'USD',
+			priceSpecification: {
+				'@type': 'UnitPriceSpecification',
+				price: String(answerRadius.monthlyPrice),
+				priceCurrency: 'USD',
+				unitText: 'MONTH',
+			},
+		},
+		creator: { '@id': 'https://michiana.dev/about#joe' },
+		publisher: { '@id': 'https://michiana.dev/#business' },
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'SoftwareApplication',
+		'@id': 'https://michiana.dev/#rankradius',
+		name: 'RankRadius',
+		url: 'https://rankradius.io',
+		applicationCategory: 'BusinessApplication',
+		applicationSubCategory: 'Local marketing software',
+		operatingSystem: 'Web',
+		description:
+			'Marketing software for local businesses: drafts Google posts and website articles for the owner to approve, checks whether AI assistants name the business, checks the website and Google listing, and shows finished jobs on a map on the business website.',
+		creator: { '@id': 'https://michiana.dev/about#joe' },
+		publisher: { '@id': 'https://michiana.dev/#business' },
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://michiana.dev/' },
+			{ '@type': 'ListItem', position: 2, name: 'AI Products', item: url },
+		],
+	},
+	faqSchema(faqs),
+]);
+---
+
+<Layout title={title} description={description}>
+	<script type="application/ld+json" is:inline set:html={schema} />
+
+	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-paper">Skip to main content</a>
+
+	<Navbar client:idle />
+
+	<main id="main-content">
+		<header class="relative overflow-hidden pt-36 pb-16 sm:pt-44 sm:pb-20">
+			<div aria-hidden="true" class="bg-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(70%_60%_at_50%_30%,#000,transparent)]"></div>
+			<div class="container-x relative max-w-4xl">
+				<nav aria-label="Breadcrumb" class="text-[0.72rem] uppercase tracking-[0.16em] text-muted">
+					<a href="/" class="hover:text-ink">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">AI Products</span>
+				</nav>
+				<p class="eyebrow mt-8">Software I build and run</p>
+				<h1 class="display mt-5 text-[clamp(2.4rem,6vw,5rem)]">
+					<span class="text-fade">AI products for</span> <span class="serif-accent text-gradient pr-2">local businesses.</span>
+				</h1>
+				<p class="mt-7 max-w-2xl text-[clamp(1.05rem,1.6vw,1.2rem)] leading-relaxed text-body">
+					Besides building websites, I build and run two AI products for small businesses: <strong>AnswerRadius</strong> answers your business calls around the clock, and <strong>RankRadius</strong> drafts your Google posts and checks how your business shows up. Both work with the website and phone number you already have, and you deal directly with me, the engineer who built them.
+				</p>
+				<div class="mt-10 flex flex-col gap-3 sm:flex-row">
+					<a href="#answerradius-spotlight" class="btn-primary">AnswerRadius: AI phone answering</a>
+					<a href="#rankradius-spotlight" class="btn-ghost">RankRadius: local marketing software</a>
+				</div>
+			</div>
+		</header>
+
+		<AnswerRadiusSpotlight />
+		<RankRadiusSpotlight />
+
+		<section class="border-t border-line py-20 sm:py-24" aria-labelledby="free-tool-heading">
+			<div class="container-x">
+				<div class="reveal card grid gap-6 p-7 sm:p-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
+					<div>
+						<p class="eyebrow">Free tool</p>
+						<h2 id="free-tool-heading" class="display mt-4 text-[clamp(1.8rem,3.6vw,2.6rem)]">AI Review Responder</h2>
+						<p class="mt-4 text-[1.02rem] leading-relaxed text-body">
+							Paste a customer review and get a specific, polite reply to post on Google or Yelp in seconds. Free, five replies a day, no sign-up.
+						</p>
+					</div>
+					<div class="flex lg:justify-end">
+						<a href="/review-responder" class="btn-primary">Try the Review Responder <span aria-hidden="true">→</span></a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<RelatedReading tags={['calls', 'leads', 'seo']} />
+
+		<Faq faqs={faqs} title="Questions about the AI products" id="products-faq" />
+
+		<Contact client:visible />
+	</main>
+
+	<Footer />
+</Layout>

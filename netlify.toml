@@ -3,6 +3,10 @@
   publish = "dist"
   functions = "netlify/functions"
 
+# Pings IndexNow with the sitemap's URLs after each production deploy (never fails a deploy).
+[[plugins]]
+  package = "/netlify/plugins/indexnow"
+
 [[redirects]]
   from = "/work"
   to = "/portfolio"
