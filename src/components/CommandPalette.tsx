@@ -32,7 +32,7 @@ export default function CommandPalette() {
       { id: 'hosting', label: 'Hosting & maintenance', group: 'Navigate', hint: 'monthly care', run: go('/services#hosting-maintenance') },
       { id: 'gbp', label: 'Google Business Profile setup', group: 'Navigate', hint: 'one-time', run: go('/services#google-business-profile') },
       { id: 'answerradius', label: 'AnswerRadius (AI phone answering)', group: 'Navigate', hint: answerRadius.perMo, run: go('/services#answerradius') },
-      { id: 'rankradius', label: 'RankRadius (field-service add-on)', group: 'Navigate', run: go('/services#rankradius') },
+      { id: 'rankradius', label: 'RankRadius (marketing software add-on)', group: 'Navigate', run: go('/services#rankradius') },
       { id: 'recent-projects', label: 'Recent projects', group: 'Navigate', run: go('/#portfolio') },
       { id: 'faq', label: 'Frequently Asked Questions', group: 'Navigate', run: go('/#faq') },
       { id: 'portfolio', label: 'Portfolio', group: 'Pages', run: go('/portfolio') },

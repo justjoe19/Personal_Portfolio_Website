@@ -55,7 +55,7 @@ export const servicesFaqs: FaqItem[] = [
   ...answerRadiusFaqs,
   {
     q: 'What is RankRadius?',
-    a: 'RankRadius is a local SEO platform I built and operate for field-service businesses, available as an optional add-on. It pulls completed jobs from a company’s CRM, uses AI to turn short field notes into neighborhood-specific write-ups, matches them with Google reviews, and publishes them through a widget on the company’s own website. Learn more at rankradius.io.',
+    a: 'RankRadius is marketing software for local businesses that I built and operate, available as an optional add-on. It drafts Google Business Profile posts and website articles for you to approve, shows whether AI assistants name your business, checks your website and Google listing, and suggests places to get listed. Businesses that work on location can also show finished jobs on a map on their own website. Learn more at rankradius.io.',
   },
   ownershipFaq,
 ];
@@ -138,7 +138,7 @@ export const faqCategories: FaqCategory[] = [
       gbpFaq,
       {
         q: 'What is RankRadius, and who is it for?',
-        a: 'RankRadius is a local SEO software platform I built and operate for contractors and field-service businesses, available as an optional add-on. It pulls completed jobs from your CRM, turns short technician notes into neighborhood-level project write-ups (without ever exposing a customer’s street address), pairs them with matching Google reviews, and publishes them right onto your website. Learn more at rankradius.io.',
+        a: 'RankRadius is marketing software I built and operate for local businesses, whether customers visit you or you go to them. It’s an optional add-on. It drafts Google posts and articles for you to approve, checks what AI assistants answer and what on your website needs fixing, and helps you ask for reviews. For contractors and other on-location businesses, it also turns finished jobs into write-ups on a map on your website, without showing a customer’s house. Learn more at rankradius.io.',
       },
     ],
   },

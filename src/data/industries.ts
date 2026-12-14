@@ -100,7 +100,7 @@ export const industries: Record<string, Industry> = {
       },
       {
         title: 'Optional add-on for field-service crews: RankRadius',
-        desc: 'RankRadius turns the jobs your crew already completes into neighborhood-level proof published on your own website, paired with your Google reviews.',
+        desc: 'RankRadius puts the jobs your crew completes on a map on your own website, with your Google reviews, and also drafts Google posts and checks how your business shows up. You approve what gets published.',
         href: 'https://rankradius.io',
         linkLabel: 'Visit rankradius.io',
         proofHref: 'https://tristormrestoration.com/recent-projects',
