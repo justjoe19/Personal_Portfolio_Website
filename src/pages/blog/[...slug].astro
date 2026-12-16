@@ -18,6 +18,13 @@ type Props = CollectionEntry<'blog'>;
 const post = Astro.props;
 const { Content } = await render(post);
 
+// Related posts: most shared topics first, then newest. Always three when there are enough posts.
+const others = (await getCollection('blog')).filter((p) => p.id !== post.id);
+const shared = (p: CollectionEntry<'blog'>) => p.data.tags.filter((t) => post.data.tags.includes(t)).length;
+const related = others
+	.sort((a, b) => shared(b) - shared(a) || b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+	.slice(0, 3);
+
 // Dynamic Blog Schema
 const breadcrumbSchema = JSON.stringify({
 	"@context": "https://schema.org",
@@ -37,12 +44,15 @@ const articleSchema = JSON.stringify({
 	"image": post.data.heroImage ? new URL(post.data.heroImage, Astro.site) : new URL("/og-image-v3.jpg", Astro.site),
 	"datePublished": post.data.pubDate.toISOString(),
 	"dateModified": (post.data.updatedDate ?? post.data.pubDate).toISOString(),
-	"publisher": { "@type": "Organization", "name": "Michiana Dev LLC", "url": "https://michiana.dev" },
+	"mainEntityOfPage": new URL(`/blog/${post.id}/`, Astro.site).toString(),
+	"publisher": { "@id": "https://michiana.dev/#business" },
 	"author": {
 		"@type": "Person",
+		"@id": "https://michiana.dev/about#joe",
 		"name": "Joe Hollenbach",
-		"url": "https://michiana.dev"
-	}
+		"url": "https://michiana.dev/about"
+	},
+	...(post.data.tags.length ? { "keywords": post.data.tags.join(", ") } : {})
 });
 
 // Append the brand only when the result still fits in a search result (~60 chars).
@@ -78,7 +88,7 @@ const minutes = Math.max(1, Math.round(words / 230));
 				<h1 class="display mt-8 text-[clamp(2.4rem,5.5vw,4rem)]">{post.data.title}</h1>
 				<p class="mt-6 text-lg leading-relaxed text-body">{post.data.description}</p>
 				<div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-line py-4 text-sm text-muted">
-					<span class="font-semibold text-ink">Joe Hollenbach</span>
+					<a href="/about" rel="author" class="font-semibold text-ink hover:text-accent">Joe Hollenbach</a>
 					<span aria-hidden="true">·</span>
 					<time datetime={post.data.pubDate.toISOString()}>{fmt(post.data.pubDate)}</time>
 					{post.data.updatedDate && (
@@ -105,6 +115,23 @@ const minutes = Math.max(1, Math.round(words / 230));
 				<BlogCTA />
 			</div>
 		</article>
+
+		{related.length > 0 && (
+			<aside class="container-x mt-20 max-w-[1000px]" aria-labelledby="related-heading">
+				<h2 id="related-heading" class="text-2xl font-semibold tracking-tight text-ink">Related posts</h2>
+				<ul class="mt-6 grid gap-4 md:grid-cols-3">
+					{related.map((r) => (
+						<li>
+							<a href={`/blog/${r.id}/`} class="spotlight card group flex h-full flex-col p-6">
+								<time datetime={r.data.pubDate.toISOString()} class="text-xs text-muted">{fmt(r.data.pubDate)}</time>
+								<h3 class="mt-2 text-lg font-semibold leading-snug tracking-tight text-ink group-hover:text-sky">{r.data.seoTitle ?? r.data.title}</h3>
+								<p class="mt-2 text-sm leading-relaxed text-muted">{r.data.description}</p>
+							</a>
+						</li>
+					))}
+				</ul>
+			</aside>
+		)}
 	</main>
 
 	<Footer />

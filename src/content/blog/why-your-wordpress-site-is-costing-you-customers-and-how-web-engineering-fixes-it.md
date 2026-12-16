@@ -6,6 +6,7 @@ updatedDate: 2026-09-26T09:00:00.000-04:00
 description: "Is your WordPress site slow or not bringing in calls? Seven warning signs, what usually causes them, and how to decide between fixing and rebuilding."
 heroImage: /assets/183028.webp
 heroImageAlt: A frustrated business owner holding his head while looking at a WordPress dashboard showing declining revenue due to slow load times and failed conversions
+tags: [wordpress, speed, leads]
 ---
 A lot of contractors and service businesses around South Bend, Mishawaka, and Elkhart have a WordPress website that was built a few years ago, looked fine at launch, and has slowly become a problem nobody wants to deal with.
 

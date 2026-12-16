@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import RelatedReading from '../components/RelatedReading.astro';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer.astro';
 import Faq from '../components/Faq.astro';
@@ -76,6 +77,13 @@ const schema = JSON.stringify([
 ]);
 
 const check = '<svg class="mt-[3px] h-4 w-4 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+// Blog topics most useful to each industry's visitors (matched against post `tags`).
+const blogTopics: Record<string, string[]> = {
+	contractors: ['calls', 'leads', 'speed'],
+	restaurants: ['speed', 'seo', 'platform'],
+	'small-business': ['seo', 'wordpress', 'security'],
+};
 ---
 
 <Layout title={industry.title} description={industry.description}>
@@ -230,6 +238,8 @@ const check = '<svg class="mt-[3px] h-4 w-4 shrink-0 text-leaf" viewBox="0 0 24 
 				</ul>
 			</div>
 		</section>
+
+		<RelatedReading tags={blogTopics[industry.slug] ?? ['seo', 'speed']} />
 
 		<Faq faqs={industry.faqs} title={`${industry.name}: common questions`} id="faq" />
 		<Contact client:visible defaultIndustry={industry.contactIndustry} heading={industry.contactHeading} />

@@ -33,6 +33,12 @@ export const ownershipFaq: FaqItem = {
   a: 'Yes, 100%. You own your domain name, your content, and the finished website.',
 };
 
+/** RankRadius in one answer; used on /services and /products. */
+export const rankRadiusFaq: FaqItem = {
+  q: 'What is RankRadius?',
+  a: 'RankRadius is marketing software for local businesses that I built and operate, available as an optional add-on. It drafts Google Business Profile posts and website articles for you to approve, shows whether AI assistants name your business, checks your website and Google listing, and suggests places to get listed. Businesses that work on location can also show finished jobs on a map on their own website. Learn more at rankradius.io.',
+};
+
 /** /services FAQ: packages, timeline, hosting, RankRadius. */
 export const servicesFaqs: FaqItem[] = [
   {
@@ -53,10 +59,7 @@ export const servicesFaqs: FaqItem[] = [
   },
   gbpFaq,
   ...answerRadiusFaqs,
-  {
-    q: 'What is RankRadius?',
-    a: 'RankRadius is marketing software for local businesses that I built and operate, available as an optional add-on. It drafts Google Business Profile posts and website articles for you to approve, shows whether AI assistants name your business, checks your website and Google listing, and suggests places to get listed. Businesses that work on location can also show finished jobs on a map on their own website. Learn more at rankradius.io.',
-  },
+  rankRadiusFaq,
   ownershipFaq,
 ];
 

@@ -1,6 +1,6 @@
 ---
 import { answerRadius } from '../data/answerradius';
-const items = [
+const items: { num: string; title: string; price: string; desc: string; href: string; external?: boolean }[] = [
 	{
 		num: '01',
 		title: 'Simple starter & business sites',
@@ -34,8 +34,7 @@ const items = [
 		title: 'AI phone answering',
 		price: answerRadius.perMonth,
 		desc: 'AnswerRadius answers your business calls 24/7, takes messages, and reaches you right away for emergencies. First week free.',
-		href: 'https://answerradius.io',
-		external: true,
+		href: '/products#answerradius-spotlight',
 	},
 ];
 ---

@@ -1,4 +1,5 @@
 ---
+import RelatedReading from '../../components/RelatedReading.astro';
 import Layout from '../../layouts/Layout.astro';
 import Navbar from '../../components/Navbar';
 import CaseStudies from '../../components/CaseStudies.astro';
@@ -160,6 +161,15 @@ const comparisonRows = [
 ];
 
 const check = '<svg class="mt-[3px] h-4 w-4 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+// Vary the blog posts each city page links to, so every post gets links from city pages.
+const cityTopicSets = [
+	['seo', 'speed', 'wordpress'],
+	['wordpress', 'security', 'platform'],
+	['speed', 'leads', 'seo'],
+	['seo', 'google-business-profile', 'calls'],
+];
+const cityTopics = cityTopicSets[cityPages.findIndex((c) => c.slug === city.slug) % cityTopicSets.length];
 ---
 
 <Layout title={city.seoTitle} description={city.metaDescription}>
@@ -398,6 +408,8 @@ const check = '<svg class="mt-[3px] h-4 w-4 shrink-0 text-leaf" viewBox="0 0 24 
 				</p>
 			</div>
 		</section>
+
+		<RelatedReading tags={cityTopics} heading={`Reading for ${city.name} business owners`} />
 
 		<Faq faqs={city.faqs} title={`Web design in ${city.name}, ${city.state}: FAQ`} id="faq" />
 

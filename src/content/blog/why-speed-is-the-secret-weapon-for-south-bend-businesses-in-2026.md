@@ -6,6 +6,7 @@ updatedDate: 2026-09-26T09:00:00.000-04:00
 description: "A slow website costs you calls. Why speed matters for South Bend service businesses, how to test your site for free, and what actually makes it fast."
 heroImage: /assets/gemini_generated_image_2xp3hk2xp3hk2xp3-2.webp
 heroImageAlt: A laptop displaying a perfect 100 Google Lighthouse Performance score next to a "Core Web Vitals Optimized" graphic with an upward growth arrow
+tags: [speed, seo, leads]
 ---
 Picture a homeowner in Mishawaka with water coming through the ceiling. They grab their phone, search "emergency water damage repair," and tap the first few results. One site is still loading a giant slideshow. The next one shows a phone number right away.
 

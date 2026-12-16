@@ -1,0 +1,43 @@
+---
+// A short "From the blog" list for landing pages, picked by topic so blog posts get
+// internal links from the pages that rank (industry and city pages).
+import { getCollection } from 'astro:content';
+
+interface Props {
+	/** Topics to match against each post's `tags`, most important first. */
+	tags: string[];
+	heading?: string;
+	limit?: number;
+}
+
+const { tags, heading = 'From the blog', limit = 3 } = Astro.props;
+const score = (postTags: string[]) =>
+	tags.reduce((sum, t, i) => sum + (postTags.includes(t) ? tags.length - i : 0), 0);
+const posts = (await getCollection('blog'))
+	.map((p) => ({ p, s: score(p.data.tags) }))
+	.filter((x) => x.s > 0)
+	.sort((a, b) => b.s - a.s || b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf())
+	.slice(0, limit)
+	.map((x) => x.p);
+---
+
+{posts.length > 0 && (
+	<section class="border-t border-line py-16 sm:py-20" aria-labelledby="related-reading-heading">
+		<div class="container-x">
+			<div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+				<h2 id="related-reading-heading" class="text-2xl font-semibold tracking-tight text-ink">{heading}</h2>
+				<a href="/blog" class="link-arrow text-sm">All posts <span aria-hidden="true">→</span></a>
+			</div>
+			<ul class="mt-6 grid gap-4 md:grid-cols-3">
+				{posts.map((post) => (
+					<li>
+						<a href={`/blog/${post.id}/`} class="spotlight card group flex h-full flex-col p-6">
+							<h3 class="text-lg font-semibold leading-snug tracking-tight text-ink group-hover:text-sky">{post.data.seoTitle ?? post.data.title}</h3>
+							<p class="mt-2 text-sm leading-relaxed text-muted">{post.data.description}</p>
+						</a>
+					</li>
+				))}
+			</ul>
+		</div>
+	</section>
+)}

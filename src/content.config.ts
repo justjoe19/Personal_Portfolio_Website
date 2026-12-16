@@ -13,6 +13,8 @@ const blog = defineCollection({
 		updatedDate: z.coerce.date().optional(),
 		heroImage: z.string().optional(),
 		heroImageAlt: z.string().optional(),
+		// Topics used to pick "Related posts" (e.g. seo, speed, wordpress, security, calls).
+		tags: z.array(z.string()).default([]),
 	}),
 });
 

@@ -51,7 +51,7 @@ export const industries: Record<string, Industry> = {
     slug: 'contractors',
     name: 'Contractors & home services',
     contactIndustry: 'Contractor/home services',
-    title: 'Contractor Websites in Mishawaka, South Bend & Michiana | Michiana Dev',
+    title: 'Contractor Websites in Mishawaka & South Bend | Michiana Dev',
     description:
       'Lead-focused websites for Michiana contractors (roofing, restoration, HVAC, plumbing, remodeling): tap-to-call, free-estimate forms, service & town pages, and Google Business Profile setup.',
     eyebrow: 'Contractors & Home Services · Michiana',
@@ -143,7 +143,7 @@ export const industries: Record<string, Industry> = {
     slug: 'restaurants',
     name: 'Restaurants & hospitality',
     contactIndustry: 'Restaurant',
-    title: 'Restaurant Website Design in Mishawaka & South Bend | Michiana Dev',
+    title: 'Restaurant Websites in Mishawaka & South Bend | Michiana Dev',
     description:
       'Fast, photo-forward restaurant websites for Michiana: mobile-friendly menus (no pinched PDFs), hours, online ordering or reservations, and Google Business Profile setup.',
     eyebrow: 'Restaurants, Cafes & Hospitality · Michiana',
@@ -222,7 +222,7 @@ export const industries: Record<string, Industry> = {
     slug: 'small-business',
     name: 'Small businesses & professional services',
     contactIndustry: 'Professional, medical & insurance',
-    title: 'Small Business Web Design in Mishawaka, South Bend & Michiana | Michiana Dev',
+    title: 'Small Business Web Design in Mishawaka & South Bend, IN',
     description:
       'Custom websites and software for Michiana small businesses: professional services, insurance & legal, medical/dental clinics, retail shops, and B2B manufacturers.',
     eyebrow: 'Small Businesses, Professional Offices & B2B · Michiana',

@@ -2,7 +2,40 @@
 import { cityPages, areas } from '../data/areas';
 
 const extraTowns = areas.filter((a) => !('slug' in a && a.slug));
+
+interface Props {
+	/** Homepage version: one row of city links instead of a card per city. */
+	compact?: boolean;
+}
+const { compact = false } = Astro.props;
 ---
+
+{compact ? (
+<section id="areas-served" class="relative border-t border-line py-20 sm:py-24" aria-labelledby="areas-home-heading">
+	<div class="container-x">
+		<div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+			<div class="max-w-2xl">
+				<p class="eyebrow">Local across Michiana</p>
+				<h2 id="areas-home-heading" class="display mt-5 text-[clamp(2rem,4.2vw,3.2rem)]">
+					Based in Mishawaka, serving <span class="serif-accent text-gradient">Northern Indiana &amp; SW Michigan.</span>
+				</h2>
+			</div>
+			<a href="/service-areas" class="btn-ghost self-start sm:self-auto">
+				All 20 Michiana towns <span aria-hidden="true">→</span>
+			</a>
+		</div>
+		<ul class="reveal mt-10 flex flex-wrap gap-2.5">
+			{cityPages.map((city) => (
+				<li>
+					<a href={`/service-areas/${city.slug}`} class="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-line-strong hover:bg-sand">
+						Web design in {city.name}, {city.state} <span aria-hidden="true">→</span>
+					</a>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>
+) : (
 
 <section id="areas-served" class="relative border-t border-line py-24 sm:py-32" aria-labelledby="areas-home-heading">
 	<div class="container-x">
@@ -65,3 +98,4 @@ const extraTowns = areas.filter((a) => !('slug' in a && a.slug));
 		</ul>
 	</div>
 </section>
+)}

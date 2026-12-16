@@ -9,6 +9,7 @@
 - **Primary Service Region:** Northern Indiana & Southwest Michigan ("Michiana"), plus remote clients nationwide.
 - **Core Offerings:** Simple starter sites, full custom business websites, one-time Google Business Profile setup & handoff, custom web software / portals / SaaS, and managed website hosting & maintenance.
 - **Primary CTA:** Free, no-obligation website review (`https://michiana.dev/contact`).
+- **AI Products page:** `https://michiana.dev/products` (AnswerRadius AI phone answering and RankRadius local marketing software, both built and run by Joe Hollenbach).
 
 ---
 

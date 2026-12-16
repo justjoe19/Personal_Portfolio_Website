@@ -10,6 +10,22 @@ const posts = (await getCollection('blog')).sort(
 );
 const [lead, ...rest] = posts;
 
+const blogSchema = JSON.stringify({
+	'@context': 'https://schema.org',
+	'@type': 'Blog',
+	'@id': 'https://michiana.dev/blog#blog',
+	name: 'Michiana Dev Blog',
+	url: 'https://michiana.dev/blog',
+	publisher: { '@id': 'https://michiana.dev/#business' },
+	author: { '@id': 'https://michiana.dev/about#joe' },
+	blogPost: posts.map((p) => ({
+		'@type': 'BlogPosting',
+		headline: p.data.title,
+		url: `https://michiana.dev/blog/${p.id}/`,
+		datePublished: p.data.pubDate.toISOString(),
+	})),
+});
+
 const fmt = (d: Date) => d.toLocaleDateString('en-us', { year: 'numeric', month: 'short', day: 'numeric' });
 ---
 
@@ -18,6 +34,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-us', { year: 'numeric', month:
 	description="Practical advice on websites, local SEO, and software for contractors and small businesses in South Bend, Mishawaka, Elkhart, and across Michiana."
 	type="website"
 >
+	<script type="application/ld+json" is:inline set:html={blogSchema} />
 	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-paper">Skip to main content</a>
 
 	<Navbar client:idle />

@@ -6,6 +6,7 @@ updatedDate: 2026-09-26T09:00:00.000-04:00
 description: "Not showing up in local search? The three local SEO mistakes I see most from South Bend, Mishawaka, and Elkhart businesses, and how to fix each one."
 heroImage: /assets/blg.webp
 heroImageAlt: A laptop displaying a blog post titled "The 3 Biggest SEO Mistakes Michiana Small Businesses Make in 2026" alongside a perfect 100 Core Web Vitals score
+tags: [seo, google-business-profile]
 ---
 When someone in Granger searches "furnace repair near me" or someone in Elkhart searches "roof leak repair," Google shows two things: a map with three businesses (the "local pack") and a list of websites underneath. If your business isn't in either spot, that customer is calling someone else.
 
