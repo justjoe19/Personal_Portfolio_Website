@@ -14,9 +14,9 @@ import { answerRadiusFaqs, rankRadiusFaq, faqSchema } from '../data/faqs';
 // which is the page meant to rank for the product's name; there are no per-product pages here.
 // Order rule (GEMINI.md): AnswerRadius before RankRadius everywhere.
 
-const title = 'AI Products for Local Businesses | Michiana Dev';
+const title = 'AI Solutions for Local Businesses | Michiana Dev';
 const description =
-	'AnswerRadius answers your business calls 24/7 and RankRadius drafts your Google posts and checks how you show up. AI software built and run in Mishawaka, IN.';
+	'AI solutions for small businesses: AnswerRadius answers your calls 24/7 and RankRadius drafts your Google posts and checks AI search. Built in Mishawaka, IN.';
 const url = 'https://michiana.dev/products';
 
 const faqs = [
@@ -95,7 +95,7 @@ const schema = JSON.stringify([
 		'@type': 'BreadcrumbList',
 		itemListElement: [
 			{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://michiana.dev/' },
-			{ '@type': 'ListItem', position: 2, name: 'AI Products', item: url },
+			{ '@type': 'ListItem', position: 2, name: 'AI Solutions', item: url },
 		],
 	},
 	faqSchema(faqs),
@@ -114,14 +114,14 @@ const schema = JSON.stringify([
 			<div aria-hidden="true" class="bg-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(70%_60%_at_50%_30%,#000,transparent)]"></div>
 			<div class="container-x relative max-w-4xl">
 				<nav aria-label="Breadcrumb" class="text-[0.72rem] uppercase tracking-[0.16em] text-muted">
-					<a href="/" class="hover:text-ink">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">AI Products</span>
+					<a href="/" class="hover:text-ink">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">AI Solutions</span>
 				</nav>
 				<p class="eyebrow mt-8">Software I build and run</p>
 				<h1 class="display mt-5 text-[clamp(2.4rem,6vw,5rem)]">
-					<span class="text-fade">AI products for</span> <span class="serif-accent text-gradient pr-2">local businesses.</span>
+					<span class="text-fade">AI solutions for</span> <span class="serif-accent text-gradient pr-2">local businesses.</span>
 				</h1>
 				<p class="mt-7 max-w-2xl text-[clamp(1.05rem,1.6vw,1.2rem)] leading-relaxed text-body">
-					Besides building websites, I build and run two AI products for small businesses: <strong>AnswerRadius</strong> answers your business calls around the clock, and <strong>RankRadius</strong> drafts your Google posts and checks how your business shows up. Both work with the website and phone number you already have, and you deal directly with me, the engineer who built them.
+					Besides building websites and custom AI features, I build and run two AI products for small businesses: <strong>AnswerRadius</strong> answers your business calls around the clock, and <strong>RankRadius</strong> drafts your Google posts and checks how your business shows up. Both work with the website and phone number you already have, and you deal directly with me, the engineer who built them.
 				</p>
 				<div class="mt-10 flex flex-col gap-3 sm:flex-row">
 					<a href="#answerradius-spotlight" class="btn-primary">AnswerRadius: AI phone answering</a>
@@ -152,7 +152,7 @@ const schema = JSON.stringify([
 
 		<RelatedReading tags={['calls', 'leads', 'seo']} />
 
-		<Faq faqs={faqs} title="Questions about the AI products" id="products-faq" />
+		<Faq faqs={faqs} title="Questions about the AI solutions" id="products-faq" />
 
 		<Contact client:visible />
 	</main>

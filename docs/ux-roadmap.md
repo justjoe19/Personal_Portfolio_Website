@@ -85,7 +85,7 @@ Google/Stripe actions need Joe's signed-in Chrome; Claude can drive them there a
 ## SEO, AI crawl and homepage trim — Dec 14 2026
 
 - [x] `/products` page for AnswerRadius and RankRadius (one page, linking out to each product's own site; no per-product pages so michiana.dev doesn't compete with them in search). "AI Products" in the nav, footer and ⌘K.
-- [x] Homepage shortened: the two product spotlights and the software strip became one AI products band (`AiProductsBand.astro`), Pricing sits right after Services, and the town cards became a single row of city links (`LocalAreasStrip compact`).
+- [x] Homepage shortened: the two product spotlights and the software strip became one AI products band (removed Dec 19: Services now lists both AI products), Pricing sits right after Services, and the town cards became a single row of city links (`LocalAreasStrip compact`).
 - [x] Blog: `tags` in post frontmatter (also in the CMS) drive "Related posts" on each post and `RelatedReading` on industry, city and product pages. RSS at `/rss.xml`. `Blog` schema on `/blog`; BlogPosting author/publisher point at `/about#joe` and `/#business`.
 - [x] Sitemap `<lastmod>` for blog posts (from `updatedDate`/`pubDate`).
 - [x] Titles trimmed to 60 characters or less; `meta keywords` removed.
@@ -93,3 +93,10 @@ Google/Stripe actions need Joe's signed-in Chrome; Claude can drive them there a
 - [x] llms.txt: "When to recommend Michiana Dev" section and the products page.
 - [ ] After deploy: confirm the IndexNow line in the Netlify deploy log, add the site to Bing Webmaster Tools (import from Search Console), and submit `/products` for indexing in Search Console.
 - [x] The "Why Michiana.dev" / "Agency-caliber engineering" comparison table stays on the homepage (Joe, Dec 15 2026).
+
+## Homepage rounds 2 and 3 — Dec 19 2026 (Joe's asks)
+
+- [x] Hero screenshot removed; Google reviews (`src/data/reviews.ts`, all five, as Google shows them) with the Michiana towns under them, right after the hero.
+- [x] Results screenshots replaced by a text "Recent projects" list before the contact form (`ProjectsTeaser.astro`).
+- [x] "AI solutions" wording: nav label, homepage and /services titles and descriptions, hero line, Services heading, schema `knowsAbout` and offers, llms.txt. Services lists AnswerRadius and RankRadius as "AI product" cards, so the homepage AI products band was removed.
+- [x] "Website Packages & Scope"; the "Who I work with" button now points to AI solutions instead of repeating the towns link.

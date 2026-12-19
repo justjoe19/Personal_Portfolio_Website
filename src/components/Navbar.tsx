@@ -3,7 +3,7 @@ import Logo from './Logo';
 
 const LINKS = [
   { href: '/services', label: 'Services & Packages' },
-  { href: '/products', label: 'AI Products' },
+  { href: '/products', label: 'AI Solutions' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/service-areas', label: 'Service Areas' },
   { href: '/about', label: 'About' },

@@ -1,6 +1,6 @@
 ---
 import { answerRadius } from '../data/answerradius';
-const items: { num: string; title: string; price: string; desc: string; href: string; external?: boolean }[] = [
+const items: { num: string; title: string; price: string; desc: string; href: string; external?: boolean; ai?: boolean }[] = [
 	{
 		num: '01',
 		title: 'Simple starter & business sites',
@@ -17,9 +17,9 @@ const items: { num: string; title: string; price: string; desc: string; href: st
 	},
 	{
 		num: '03',
-		title: 'Custom websites & software',
+		title: 'Custom software & AI solutions',
 		price: 'Scoped to fit',
-		desc: 'Easy-to-update content editors, restaurant menus & ordering, booking systems, client portals, and custom web applications.',
+		desc: 'Client portals, booking systems, restaurant ordering, and practical AI features like automated review replies and intake that save your team time.',
 		href: '/services#software',
 	},
 	{
@@ -31,10 +31,19 @@ const items: { num: string; title: string; price: string; desc: string; href: st
 	},
 	{
 		num: '05',
-		title: 'AI phone answering',
+		title: 'AnswerRadius: AI phone answering',
 		price: answerRadius.perMonth,
-		desc: 'AnswerRadius answers your business calls 24/7, takes messages, and reaches you right away for emergencies. First week free.',
+		desc: 'An AI receptionist that answers your business calls 24/7 in English and Spanish, takes messages, and reaches you right away for emergencies. First week free.',
 		href: '/products#answerradius-spotlight',
+		ai: true,
+	},
+	{
+		num: '06',
+		title: 'RankRadius: AI marketing software',
+		price: 'Ask for pricing',
+		desc: 'Drafts your Google posts and articles for you to approve, checks whether AI assistants like ChatGPT name your business, and shows finished jobs on a map.',
+		href: '/products#rankradius-spotlight',
+		ai: true,
 	},
 ];
 ---
@@ -45,10 +54,10 @@ const items: { num: string; title: string; price: string; desc: string; href: st
 			<div class="max-w-3xl">
 				<p class="eyebrow">Services</p>
 				<h2 id="services-heading" class="display mt-5 text-[clamp(2.4rem,5.4vw,4.4rem)]">
-					Websites, software, and <span class="serif-accent text-gradient">local search setup.</span>
+					Websites, software, and <span class="serif-accent text-gradient">AI solutions.</span>
 				</h2>
 				<p class="mt-5 max-w-2xl text-lg leading-relaxed text-body">
-					Everything your business needs to look sharp online, show up in local searches, and turn visitors into customers—designed and built by one person in Mishawaka.
+					Everything your business needs to look sharp online, show up in Google and AI search, and turn visitors into customers, plus two AI products I built and run. All from one engineer in Mishawaka.
 				</p>
 			</div>
 			<a href="/services" class="btn-ghost self-start sm:self-auto">All services &amp; details <span aria-hidden="true">→</span></a>
@@ -59,7 +68,7 @@ const items: { num: string; title: string; price: string; desc: string; href: st
 				<li>
 					<a href={i.href} {...(i.external ? { target: '_blank', rel: 'noopener' } : {})} class="spotlight card reveal group flex h-full flex-col p-6">
 						<div class="flex items-center justify-between gap-2">
-							<span class="text-xs text-muted">{i.num}</span>
+							<span class="text-xs text-muted">{i.num}{i.ai && <span class="ml-2 rounded-full bg-leaf/12 px-2 py-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-leaf">AI product</span>}</span>
 							<span class="rounded-full border border-line bg-sand px-2.5 py-0.5 text-[0.68rem] font-medium text-accent">{i.price}</span>
 						</div>
 						<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink group-hover:text-sky">{i.title}</h3>
