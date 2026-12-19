@@ -11,9 +11,8 @@ const columns = [
 			{ label: 'Simple starter sites', href: '/services#website' },
 			{ label: 'Business website + Local Launch', href: '/services#local-launch' },
 			{ label: 'Google Business Profile setup', href: '/services#google-business-profile' },
-			{ label: 'Custom websites & software', href: '/services#software' },
+			{ label: 'Custom software & AI solutions', href: '/services#software' },
 			{ label: 'Hosting & maintenance ($100/mo)', href: '/services#hosting-maintenance' },
-			{ label: 'AI solutions (AnswerRadius, RankRadius)', href: '/products' },
 			{ label: 'Website packages & scope', href: '/services#pricing' },
 		],
 	},
@@ -23,8 +22,14 @@ const columns = [
 			{ label: 'Contractors & home services', href: '/contractors' },
 			{ label: 'Restaurants & hospitality', href: '/restaurants' },
 			{ label: 'Small businesses & B2B', href: '/small-business' },
+		],
+	},
+	{
+		title: 'AI Solutions',
+		links: [
+			{ label: 'All AI solutions', href: '/products' },
 			{ label: 'AnswerRadius (AI phone answering) ↗', href: 'https://answerradius.io', external: true },
-			{ label: 'RankRadius (local marketing software) ↗', href: 'https://rankradius.io', external: true },
+			{ label: 'RankRadius (AI marketing software) ↗', href: 'https://rankradius.io', external: true },
 			{ label: 'Free AI Review Responder', href: '/review-responder' },
 		],
 	},
@@ -50,14 +55,14 @@ const columns = [
 
 <footer class="relative overflow-hidden border-t border-night-line bg-night text-slate-300">
 	<div class="container-x pt-20 pb-10">
-		<div class="grid gap-12 lg:grid-cols-[1.35fr_1fr_1fr_1fr_0.9fr]">
+		<div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr_0.9fr]">
 			<div>
 				<a href="/" class="inline-flex items-center gap-2.5 text-white" aria-label="Michiana Dev — home">
 					<Logo className="h-9 w-9" />
 					<span class="text-lg font-semibold tracking-tight">Michiana<span class="text-slate-400">.dev</span></span>
 				</a>
 				<p class="mt-5 max-w-xs leading-relaxed text-slate-400">
-					A local web design and software studio in Mishawaka, Indiana, building fast, custom websites and software for small businesses across Northern Indiana and Southwest Michigan.
+					A local web design, software and AI solutions studio in Mishawaka, Indiana, building fast, custom websites, software and AI tools for small businesses across Northern Indiana and Southwest Michigan.
 				</p>
 				<p class="mt-6 space-y-1.5">
 					<a href="/contact" class="block font-medium text-white hover:text-sky-300">Free website review →</a>
@@ -85,7 +90,7 @@ const columns = [
 
 		<div class="mt-10 flex flex-col gap-3 border-t border-night-line pt-8 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
 			<p>© {year} Michiana Dev LLC · Mishawaka, Indiana.</p>
-			<div class="flex flex-wrap gap-5">
+			<div class="flex flex-wrap gap-x-5 gap-y-1 [&>a]:inline-block [&>a]:py-2">
 				<a href="/privacy" class="hover:text-white">Privacy</a>
 				<a href="/llms.txt" class="hover:text-white">llms.txt</a>
 				<a href="https://share.google/Shycqyc3DYoD1z9DR" target="_blank" rel="noopener noreferrer" class="hover:text-white">Google Profile</a>

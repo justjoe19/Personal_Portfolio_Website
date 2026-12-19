@@ -6,8 +6,8 @@ const LINKS = [
   { href: '/products', label: 'AI Solutions' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/service-areas', label: 'Service Areas' },
+  { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
-  { href: '/faq', label: 'FAQ' },
 ];
 
 const INDUSTRIES = [

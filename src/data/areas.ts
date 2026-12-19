@@ -71,7 +71,7 @@ export const cityPages: CityLandingPage[] = [
     distanceNote: 'Home studio located right here in Mishawaka, IN',
     seoTitle: 'Web Design & Developer in Mishawaka, IN | Michiana Dev',
     metaDescription:
-      'Michiana Dev LLC is a local web design and software studio based in Mishawaka, IN. Custom websites for Mishawaka small businesses, contractors, and restaurants for your budget.',
+      'Web design and AI solutions in Mishawaka, IN. Custom small business websites, Google Business Profile setup and AI phone answering, built locally.',
     eyebrow: 'Mishawaka, Indiana · Home Studio',
     h1: ['Custom websites & software built right here in', 'Mishawaka, Indiana.'],
     intro:
@@ -131,7 +131,7 @@ export const cityPages: CityLandingPage[] = [
     distanceNote: '10 minutes from Downtown South Bend & Eddy Street',
     seoTitle: 'Web Design South Bend, IN | Custom Websites | Michiana Dev',
     metaDescription:
-      'Custom web design and software development for South Bend, IN small businesses. Fast, mobile-first websites—from simple starter sites to full custom builds—by a local Michiana engineer.',
+      'Web design in South Bend, IN: fast custom websites, Google Business Profile setup and AI tools for South Bend small businesses, from nearby Mishawaka.',
     eyebrow: 'South Bend, Indiana · Local Web Studio',
     h1: ['High-performing web design for', 'South Bend businesses.'],
     intro:
