@@ -58,7 +58,7 @@ export const projects: Project[] = [
       'A bilingual (EN/ES) 24/7 emergency-response site with instant tap-to-call, live RankRadius project proof, and dedicated Michiana service and town pages.',
     testimonial: {
       quote:
-        'The TriStorm Team loves working with Joe! He created our website and truly took the time to understand our company and brand.',
+        'Joe made my business website and I couldn’t be happier. He was professional, responsive, and truly understood my vision. The final product looks amazing and functions perfectly. I highly recommend working with him!',
       name: 'Hannah',
       role: 'Owner, TriStorm Restoration',
       href: 'https://share.google/Shycqyc3DYoD1z9DR',
