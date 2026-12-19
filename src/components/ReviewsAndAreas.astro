@@ -1,0 +1,59 @@
+---
+// Right under the homepage hero: Google reviews first, then the Michiana towns served.
+// Replaces the hero screenshot, its review strip, the town marquee and the old
+// "Local across Michiana" section.
+import { reviews, googleReviewsUrl } from '../data/reviews';
+import { cityPages, areas } from '../data/areas';
+---
+
+<section id="reviews" class="relative border-t border-line py-20 sm:py-28" aria-labelledby="reviews-heading">
+	<div class="container-x">
+		<div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+			<div class="max-w-2xl">
+				<p class="eyebrow">Google reviews</p>
+				<h2 id="reviews-heading" class="display mt-5 text-[clamp(2.1rem,4.6vw,3.6rem)]">
+					What Michiana business owners <span class="serif-accent text-gradient pr-2">say.</span>
+				</h2>
+			</div>
+			<a href={googleReviewsUrl} target="_blank" rel="noopener noreferrer" class="btn-ghost self-start sm:self-auto">
+				<span class="text-gold" aria-hidden="true">★★★★★</span> Read them on Google <span aria-hidden="true">↗</span>
+			</a>
+		</div>
+
+		<ul class="mt-12 grid gap-4 md:grid-cols-2">
+			{reviews.map((r) => (
+				<li class="reveal">
+					<figure class="card flex h-full flex-col p-6 sm:p-7">
+						<span class="text-sm text-gold" aria-label="5 out of 5 stars">★★★★★</span>
+						<blockquote class="mt-3 text-[1.02rem] leading-relaxed text-ink">“{r.quote}”</blockquote>
+						<figcaption class="mt-auto pt-4 text-sm">
+							<span class="font-semibold text-ink">{r.name}</span>
+							<span class="block text-xs text-muted">{r.role}</span>
+						</figcaption>
+					</figure>
+				</li>
+			))}
+		</ul>
+
+		<div class="reveal mt-14 rounded-3xl border border-line bg-sand/60 p-6 sm:p-8">
+			<div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+				<div>
+					<p class="eyebrow">Local across Michiana</p>
+					<h3 class="mt-2 text-xl font-semibold tracking-tight text-ink">
+						Based in Mishawaka, serving Northern Indiana &amp; Southwest Michigan.
+					</h3>
+				</div>
+				<a href="/service-areas" class="link-arrow shrink-0 text-sm">All {areas.length} Michiana towns <span aria-hidden="true">→</span></a>
+			</div>
+			<ul class="mt-5 flex flex-wrap gap-2.5">
+				{cityPages.map((city) => (
+					<li>
+						<a href={`/service-areas/${city.slug}`} class="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-line-strong hover:bg-sand">
+							Web design in {city.name}, {city.state} <span aria-hidden="true">→</span>
+						</a>
+					</li>
+				))}
+			</ul>
+		</div>
+	</div>
+</section>

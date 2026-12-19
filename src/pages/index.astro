@@ -3,13 +3,13 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero.astro';
 import WhoIWorkWith from '../components/WhoIWorkWith.astro';
-import CaseStudies from '../components/CaseStudies.astro';
+import ReviewsAndAreas from '../components/ReviewsAndAreas.astro';
+import ProjectsTeaser from '../components/ProjectsTeaser.astro';
 import AiProductsBand from '../components/AiProductsBand.astro';
 import WhyCustom from '../components/WhyCustom.astro';
 import ServicesSummary from '../components/ServicesSummary.astro';
 import AboutTeaser from '../components/AboutTeaser.astro';
 import Pricing from '../components/Pricing.astro';
-import LocalAreasStrip from '../components/LocalAreasStrip.astro';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer.astro';
 ---
@@ -26,14 +26,14 @@ import Footer from '../components/Footer.astro';
 
 	<main id="main-content">
 		<Hero />
+		<ReviewsAndAreas />
 		<WhoIWorkWith />
-		<CaseStudies showSoftwareStrip={false} />
 		<WhyCustom />
 		<ServicesSummary />
 		<Pricing compact />
 		<AiProductsBand />
 		<AboutTeaser />
-		<LocalAreasStrip compact />
+		<ProjectsTeaser />
 		<Contact client:visible />
 	</main>
 

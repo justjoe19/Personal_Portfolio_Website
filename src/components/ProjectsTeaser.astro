@@ -1,0 +1,35 @@
+---
+// Homepage lead-in to /portfolio: one line per recent client site, no screenshots
+// (the portfolio page has those), so the homepage stays short.
+import { projects } from '../data/projects';
+
+const sites = projects.filter((p) => p.kind === 'Website');
+---
+
+<section id="portfolio" class="border-t border-line py-20 sm:py-24" aria-labelledby="portfolio-heading">
+	<div class="container-x">
+		<div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+			<div class="max-w-2xl">
+				<p class="eyebrow">Recent projects</p>
+				<h2 id="portfolio-heading" class="display mt-5 text-[clamp(2.1rem,4.6vw,3.6rem)]">
+					Built for Michiana <span class="serif-accent text-gradient pr-2">businesses.</span>
+				</h2>
+			</div>
+			<a href="/portfolio" class="btn-primary self-start sm:self-auto">See the full portfolio <span aria-hidden="true">→</span></a>
+		</div>
+
+		<ul class="mt-10 grid gap-3 sm:grid-cols-2">
+			{sites.map((p) => (
+				<li>
+					<a href={`/portfolio#${p.slug}`} class="spotlight card reveal group flex h-full items-center justify-between gap-4 px-5 py-4">
+						<span>
+							<span class="block font-semibold tracking-tight text-ink group-hover:text-sky">{p.name}</span>
+							<span class="block text-sm text-muted">{p.sector}</span>
+						</span>
+						<span class="shrink-0 text-sm font-medium text-ink transition-transform group-hover:translate-x-0.5" aria-hidden="true">→</span>
+					</a>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>
