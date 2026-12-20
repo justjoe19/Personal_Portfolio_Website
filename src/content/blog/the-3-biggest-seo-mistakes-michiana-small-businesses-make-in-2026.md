@@ -62,7 +62,7 @@ Reviews are one of the clearest prominence signals Google has, and they matter j
 
 **The fix:**
 
-1. **Ask every happy customer**, right after the job, with a direct link to your review page.
+1. **Ask every customer**, right after the job, with a direct link to your review page.
 2. **Respond to every review** — thank the positive ones and address the negative ones calmly and specifically. Future customers read your responses. (If replying feels like a chore, try my free [AI Review Responder](/review-responder) to draft a reply in seconds.)
 3. **Show reviews on your website** next to the services they're about, so visitors see proof right where they're deciding.
 

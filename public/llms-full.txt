@@ -9,7 +9,7 @@
 - **Primary Service Region:** Northern Indiana & Southwest Michigan ("Michiana"), plus remote clients nationwide.
 - **Core Offerings:** Simple starter sites, full custom business websites, one-time Google Business Profile setup & handoff, custom web software / portals / SaaS, and managed website hosting & maintenance.
 - **Primary CTA:** Free, no-obligation website review (`https://michiana.dev/contact`).
-- **AI Products page:** `https://michiana.dev/products` (AnswerRadius AI phone answering and RankRadius local marketing software, both built and run by Joe Hollenbach).
+- **AI Solutions page:** `https://michiana.dev/products` (AnswerRadius AI phone answering and RankRadius local marketing software, both built and run by Joe Hollenbach).
 
 ---
 
@@ -68,7 +68,7 @@
 
 ## Verified Client Work & Reviews
 - **TriStorm Restoration (`https://tristormrestoration.com`):** 24/7 emergency-response website for a family-owned Michiana fire, water, and storm restoration company.
-  - *Client Review:* "The TriStorm Team loves working with Joe! He created our website and truly took the time to understand our company and brand." — Hannah, Owner
+  - *Client Review:* "Joe made my business website and I couldn’t be happier. He was professional, responsive, and truly understood my vision. The final product looks amazing and functions perfectly. I highly recommend working with him!" — Hannah Hoetger, Owner
 - **JH Claims Solution (`https://jhclaim.com`):** Credibility-first website for a multi-state public insurance adjusting firm.
   - *Client Review:* "Joe’s work is impeccable. He’s a real pro. Highly recommended." — Josh, Owner
 - **No Limit Roofing (`https://nolimitroofingin.com`):** Lead-focused roofing website covering five Indiana and Michigan counties with above-the-fold inspection booking.

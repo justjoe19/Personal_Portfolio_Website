@@ -74,7 +74,7 @@ A simple way to decide:
 
 ### Is a custom website more expensive than WordPress?
 
-Usually up front, yes. Over several years the gap narrows, because you're not paying for paid plugins, theme licenses, or emergency fixes after a bad update. Custom websites start at $2,500, with hosting and maintenance at $100/month, and every project gets a clear quote after a free consultation. See the [pricing packages](/services#pricing).
+Usually up front, yes. Over several years the gap narrows, because you're not paying for paid plugins, theme licenses, or emergency fixes after a bad update. Simple custom starter sites start at $500, fuller business websites are quoted around your scope, hosting and maintenance is $100/month, and every project gets a clear quote after a free consultation. See the [pricing packages](/services#pricing).
 
 ### Can I switch from WordPress to a custom site without losing my Google rankings?
 

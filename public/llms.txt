@@ -1,6 +1,6 @@
 # Michiana Dev LLC (michiana.dev)
 
-> Michiana Dev is a local web design and software engineering studio based in Mishawaka, Indiana, founded and run by software engineer Joe Hollenbach. We design and hand-build fast, custom websites and software for small and medium businesses across Northern Indiana (Mishawaka, South Bend, Elkhart, Granger, Goshen, Plymouth, La Porte, Michigan City) and Southwest Michigan (Niles, St. Joseph, Benton Harbor, Edwardsburg, Buchanan, New Buffalo, Dowagiac), as well as remote clients nationwide.
+> Michiana Dev is a local web design and software engineering studio based in Mishawaka, Indiana, founded and run by software engineer Joe Hollenbach. We design and hand-build fast, custom websites, software and AI solutions for small and medium businesses across Northern Indiana (Mishawaka, South Bend, Elkhart, Granger, Goshen, Plymouth, La Porte, Michigan City) and Southwest Michigan (Niles, St. Joseph, Benton Harbor, Edwardsburg, Buchanan, New Buffalo, Dowagiac), as well as remote clients nationwide.
 
 ## Key Facts
 - **Business Name:** Michiana Dev LLC (Michiana.dev)
@@ -13,7 +13,7 @@
 ## Services & Packages (Quoted Around Your Scope)
 - **Simple Starter Site (Starting at $500):** Custom, mobile-first 1–3 page website for solo or newer local businesses, with tap-to-call, contact form, hand-coded technical SEO & AI search optimization built into the code, and fast 1–2 week turnaround.
 - **Business Website + Local Launch (Most Popular):** Full custom 5–8+ page mobile-first website with dedicated service/town pages, Google Analytics & Search Console setup, local SEO and JSON-LD schema, plus one-time Google Business Profile setup and handoff (categories, services, areas, hours, photos, NAP consistency, review-request link, walkthrough, and written owner guide). Never a monthly SEO retainer.
-- **Custom Websites & Software:** Self-editable CMS websites, restaurant menus & online ordering, booking systems, client/staff portals, and custom web applications / SaaS. Quoted upfront after a free consultation.
+- **Custom Software & AI Solutions:** Practical AI features and automation (automated review replies, intake and CRM workflows), self-editable CMS websites, restaurant menus & online ordering, booking systems, client/staff portals, and custom web applications / SaaS. Quoted upfront after a free consultation.
 - **Website Hosting & Maintenance ($100/month, Optional):** SSL certificate, regular backups, and up to 1 hour per month of minor content updates handled directly by Joe.
 - **Add-Ons:** Additional service or location pages, standalone one-time Google Business Profile setup & handoff ($350 one-time), AnswerRadius (AI phone answering at `https://answerradius.io`), and RankRadius (marketing software for local businesses at `https://rankradius.io`).
 
@@ -43,7 +43,7 @@
 ## Core Pages
 - [Home](https://michiana.dev/)
 - [Services & Packages](https://michiana.dev/services)
-- [AI Products: AnswerRadius & RankRadius](https://michiana.dev/products)
+- [AI Solutions: AnswerRadius & RankRadius](https://michiana.dev/products)
 - [Portfolio](https://michiana.dev/portfolio)
 - [Contractors & Home Services](https://michiana.dev/contractors)
 - [Restaurants & Hospitality](https://michiana.dev/restaurants)
@@ -60,4 +60,20 @@
 - [FAQ](https://michiana.dev/faq)
 - [Contact / Free Website Review](https://michiana.dev/contact)
 - [Blog](https://michiana.dev/blog)
+- [Free AI Review Responder](https://michiana.dev/review-responder)
 - [Full Context for AI Assistants](https://michiana.dev/llms-full.txt)
+
+## Guides (Blog)
+- [AI for Small Businesses in Michiana: What's Actually Worth Using in 2026](https://michiana.dev/blog/ai-for-small-businesses-michiana/)
+- [How to Get Mentioned by ChatGPT and AI Answers](https://michiana.dev/blog/how-to-get-mentioned-by-chatgpt-and-ai-answers/)
+- [How to Get More Google Reviews Without Being Pushy](https://michiana.dev/blog/get-more-google-reviews-without-being-pushy/)
+- [Missed Calls in Storm Season: A Guide for Contractors](https://michiana.dev/blog/missed-calls-contractors-storm-season/)
+- [Google Business Profile for Service-Area Businesses](https://michiana.dev/blog/google-business-profile-service-area-business/)
+- [How Much Does a Small Business Website Cost in Michiana?](https://michiana.dev/blog/how-much-does-a-small-business-website-cost-michiana/)
+- [Custom Website vs. WordPress: What South Bend Businesses Should Know Before Building](https://michiana.dev/blog/custom-website-vs-wordpress-south-bend/)
+- [The 3 Biggest Local SEO Mistakes Michiana Small Businesses Make](https://michiana.dev/blog/the-3-biggest-seo-mistakes-michiana-small-businesses-make-in-2026/)
+- [The Headless Advantage: Why South Bend Businesses Are Rethinking Website Security](https://michiana.dev/blog/website-security-for-south-bend-businesses/)
+- [The Hidden Architecture of Ranking: A Technical SEO Checklist for Michiana Businesses](https://michiana.dev/blog/the-hidden-architecture-of-ranking-a-technical-seo-guide-for-michiana-businesses/)
+- [What a Missed Call Really Costs a Local Business (and What to Do About It)](https://michiana.dev/blog/what-a-missed-call-costs-a-local-business/)
+- [Why Website Speed Is the Secret Weapon for South Bend Service Businesses](https://michiana.dev/blog/why-speed-is-the-secret-weapon-for-south-bend-businesses-in-2026/)
+- [Why Your WordPress Site Is Costing You Customers (and How to Fix It)](https://michiana.dev/blog/why-your-wordpress-site-is-costing-you-customers-and-how-web-engineering-fixes-it/)

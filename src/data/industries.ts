@@ -53,7 +53,7 @@ export const industries: Record<string, Industry> = {
     contactIndustry: 'Contractor/home services',
     title: 'Contractor Websites in Mishawaka & South Bend | Michiana Dev',
     description:
-      'Lead-focused websites for Michiana contractors (roofing, restoration, HVAC, plumbing, remodeling): tap-to-call, free-estimate forms, service & town pages, and Google Business Profile setup.',
+      'Custom contractor websites from Mishawaka, IN: tap-to-call, free-estimate forms and Google Business Profile setup for South Bend and Michiana trades.',
     eyebrow: 'Contractors & Home Services · Michiana',
     h1: ['Websites that make the phone ring for', 'Michiana contractors.'],
     intro:
@@ -145,7 +145,7 @@ export const industries: Record<string, Industry> = {
     contactIndustry: 'Restaurant',
     title: 'Restaurant Websites in Mishawaka & South Bend | Michiana Dev',
     description:
-      'Fast, photo-forward restaurant websites for Michiana: mobile-friendly menus (no pinched PDFs), hours, online ordering or reservations, and Google Business Profile setup.',
+      'Fast restaurant websites with phone-friendly menus, hours and ordering links for Mishawaka, South Bend and Michiana restaurants, cafes and bars.',
     eyebrow: 'Restaurants, Cafes & Hospitality · Michiana',
     h1: ['Restaurant websites that make guests', 'hungry and easy to find.'],
     intro:
@@ -224,7 +224,7 @@ export const industries: Record<string, Industry> = {
     contactIndustry: 'Professional, medical & insurance',
     title: 'Small Business Web Design in Mishawaka & South Bend, IN',
     description:
-      'Custom websites and software for Michiana small businesses: professional services, insurance & legal, medical/dental clinics, retail shops, and B2B manufacturers.',
+      'Custom websites for Michiana small businesses, offices and B2B firms, built in Mishawaka, IN by the engineer you work with directly.',
     eyebrow: 'Small Businesses, Professional Offices & B2B · Michiana',
     h1: ['Custom websites & software built for', 'Michiana small businesses.'],
     intro:

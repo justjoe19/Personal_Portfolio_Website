@@ -3,21 +3,20 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero.astro';
 import WhoIWorkWith from '../components/WhoIWorkWith.astro';
-import CaseStudies from '../components/CaseStudies.astro';
-import AiProductsBand from '../components/AiProductsBand.astro';
+import ReviewsAndAreas from '../components/ReviewsAndAreas.astro';
+import ProjectsTeaser from '../components/ProjectsTeaser.astro';
 import WhyCustom from '../components/WhyCustom.astro';
 import ServicesSummary from '../components/ServicesSummary.astro';
 import AboutTeaser from '../components/AboutTeaser.astro';
 import Pricing from '../components/Pricing.astro';
-import LocalAreasStrip from '../components/LocalAreasStrip.astro';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer.astro';
 ---
 
 <Layout
-	title="Web Design Mishawaka & South Bend, IN | Michiana Dev"
-	ogTitle="Michiana Dev — Custom Websites & Software for Local Businesses"
-	description="Local web design and software studio in Mishawaka, IN. Fast, custom websites—from simple starter sites to full custom builds—for South Bend, Elkhart, Granger, and Michiana small businesses."
+	title="Web Design & AI Solutions in Mishawaka, IN | Michiana Dev"
+	ogTitle="Michiana Dev — Custom Websites, Software & AI Solutions for Local Businesses"
+	description="Web design, software and AI solutions from Mishawaka, IN: fast custom websites, AI phone answering and AI marketing tools for Michiana businesses."
 	isHome={true}
 >
 	<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-paper">Skip to main content</a>
@@ -26,14 +25,13 @@ import Footer from '../components/Footer.astro';
 
 	<main id="main-content">
 		<Hero />
+		<ReviewsAndAreas />
 		<WhoIWorkWith />
-		<CaseStudies showSoftwareStrip={false} />
 		<WhyCustom />
 		<ServicesSummary />
 		<Pricing compact />
-		<AiProductsBand />
 		<AboutTeaser />
-		<LocalAreasStrip compact />
+		<ProjectsTeaser />
 		<Contact client:visible />
 	</main>
 

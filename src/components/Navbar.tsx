@@ -3,11 +3,11 @@ import Logo from './Logo';
 
 const LINKS = [
   { href: '/services', label: 'Services & Packages' },
-  { href: '/products', label: 'AI Products' },
+  { href: '/products', label: 'AI Solutions' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/service-areas', label: 'Service Areas' },
+  { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
-  { href: '/faq', label: 'FAQ' },
 ];
 
 const INDUSTRIES = [
