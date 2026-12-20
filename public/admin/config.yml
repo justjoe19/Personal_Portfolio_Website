@@ -22,5 +22,5 @@ collections:
       - { label: "Description", name: "description", widget: "text" }
       - { label: "Hero Image", name: "heroImage", widget: "image", required: false }
       - { label: "Hero Image Alt Text", name: "heroImageAlt", widget: "string", required: false }
-      - { label: "Topics for related posts (seo, speed, wordpress, security, platform, calls, leads, google-business-profile)", name: "tags", widget: "list", required: false }
+      - { label: "Topics for related posts (ai, seo, speed, wordpress, security, platform, calls, leads, google-business-profile)", name: "tags", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }

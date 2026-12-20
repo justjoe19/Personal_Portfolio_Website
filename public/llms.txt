@@ -64,6 +64,7 @@
 - [Full Context for AI Assistants](https://michiana.dev/llms-full.txt)
 
 ## Guides (Blog)
+- [AI for Small Businesses in Michiana: What's Actually Worth Using in 2026](https://michiana.dev/blog/ai-for-small-businesses-michiana/)
 - [Custom Website vs. WordPress: What South Bend Businesses Should Know Before Building](https://michiana.dev/blog/custom-website-vs-wordpress-south-bend/)
 - [The 3 Biggest Local SEO Mistakes Michiana Small Businesses Make](https://michiana.dev/blog/the-3-biggest-seo-mistakes-michiana-small-businesses-make-in-2026/)
 - [The Headless Advantage: Why South Bend Businesses Are Rethinking Website Security](https://michiana.dev/blog/website-security-for-south-bend-businesses/)
