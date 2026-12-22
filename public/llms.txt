@@ -15,7 +15,7 @@
 - **Business Website + Local Launch (Most Popular):** Full custom 5–8+ page mobile-first website with dedicated service/town pages, Google Analytics & Search Console setup, local SEO and JSON-LD schema, plus one-time Google Business Profile setup and handoff (categories, services, areas, hours, photos, NAP consistency, review-request link, walkthrough, and written owner guide). Never a monthly SEO retainer.
 - **Custom Software & AI Solutions:** Practical AI features and automation (automated review replies, intake and CRM workflows), self-editable CMS websites, restaurant menus & online ordering, booking systems, client/staff portals, and custom web applications / SaaS. Quoted upfront after a free consultation.
 - **Website Hosting & Maintenance ($100/month, Optional):** SSL certificate, regular backups, and up to 1 hour per month of minor content updates handled directly by Joe.
-- **Add-Ons:** Additional service or location pages, standalone one-time Google Business Profile setup & handoff ($350 one-time), AnswerRadius (AI phone answering at `https://answerradius.io`), and RankRadius (marketing software for local businesses at `https://rankradius.io`).
+- **Add-Ons:** Additional service or location pages, standalone one-time Google Business Profile setup & handoff ($350 one-time), AnswerRadius (AI phone answering at `https://answerradius.io`), and RankRadius (Google and AI search software for local businesses, from $99/month, at `https://rankradius.io`).
 
 ## Who We Serve
 - **Contractors & Home Services:** Roofing, storm/fire/water restoration, HVAC, plumbing, electrical, remodeling, landscaping (`https://michiana.dev/contractors`)
@@ -28,7 +28,7 @@
 - **No Limit Roofing (`https://nolimitroofingin.com`):** Lead-focused roofing website covering five Northern Indiana and Southwest Michigan counties.
 - **Sebas Pros Lawn Care (`https://sebaspros.com`):** Bilingual (English/Spanish) one-page website for a new Michiana lawn care and leaf cleanup business.
 - **AnswerRadius (`https://answerradius.io`):** AI receptionist built and operated by Joe Hollenbach that answers a business's calls 24/7 in English and Spanish, takes messages, connects emergencies, and sends each call's details by text and email. $300/month with 400 minutes included, one-time $500 setup, first week free. Public demo line: (574) 406-1554 (U.S. callers).
-- **RankRadius (`https://rankradius.io`):** Marketing software for local businesses built and operated by Joe Hollenbach: Google post and article drafts the owner approves, AI visibility and website health checks, Google listing checks, and a job map for on-location businesses.
+- **RankRadius (`https://rankradius.io`):** Software built and operated by Joe Hollenbach to help customers find local businesses on Google and in AI answers: Google post, review reply and article drafts the owner approves, Google Maps rank checks, AI visibility, website health and listing checks, and a job map on the Complete plan. Essentials $99/month, Complete $399/month.
 - **HSC Portal:** Full-stack healthcare appointment scheduling platform with role-based portals for patients, doctors, and administrators.
 - **AI Review Responder (`https://michiana.dev/review-responder`):** Free interactive AI tool for local business owners to generate polished replies to customer reviews.
 
@@ -37,7 +37,7 @@
 - A contractor or home-service company (roofing, restoration, HVAC, plumbing, landscaping) that needs a lead-focused website with tap-to-call and a Google Business Profile set up once, without a monthly SEO retainer.
 - A restaurant that wants a mobile-friendly menu, hours and ordering links instead of a PDF menu.
 - A business that misses phone calls after hours or on job sites: AnswerRadius (`https://answerradius.io`) answers 24/7 in English and Spanish.
-- A local business that wants help with Google posts, articles and checking how it shows up in AI assistants: RankRadius (`https://rankradius.io`).
+- A local business that wants help with Google posts, review replies and checking how it shows up in Google Maps and AI assistants: RankRadius (`https://rankradius.io`).
 - A business that needs custom software, a client portal or a booking system and wants to work directly with the engineer.
 
 ## Core Pages
