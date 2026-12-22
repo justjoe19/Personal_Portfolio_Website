@@ -36,7 +36,7 @@ export const ownershipFaq: FaqItem = {
 /** RankRadius in one answer; used on /services and /products. */
 export const rankRadiusFaq: FaqItem = {
   q: 'What is RankRadius?',
-  a: 'RankRadius is marketing software for local businesses that I built and operate, available as an optional add-on. It drafts Google Business Profile posts and website articles for you to approve, shows whether AI assistants name your business, checks your website and Google listing, and suggests places to get listed. Businesses that work on location can also show finished jobs on a map on their own website. Learn more at rankradius.io.',
+  a: 'RankRadius is software I built and operate that helps customers find local businesses on Google and in AI answers. It drafts Google posts, review replies and website articles for you to approve, checks your Google Maps position, your website and your listing, and shows whether AI assistants name your business. Plans are $99 a month (Essentials) and $399 a month (Complete, which adds a map of your finished jobs on your website). Learn more at rankradius.io.',
 };
 
 /** /services FAQ: packages, timeline, hosting, RankRadius. */
@@ -141,7 +141,7 @@ export const faqCategories: FaqCategory[] = [
       gbpFaq,
       {
         q: 'What is RankRadius, and who is it for?',
-        a: 'RankRadius is marketing software I built and operate for local businesses, whether customers visit you or you go to them. It’s an optional add-on. It drafts Google posts and articles for you to approve, checks what AI assistants answer and what on your website needs fixing, and helps you ask for reviews. For contractors and other on-location businesses, it also turns finished jobs into write-ups on a map on your website, without showing a customer’s house. Learn more at rankradius.io.',
+        a: 'RankRadius is software I built and operate for local businesses, whether customers visit you or you go to them. It’s an optional add-on that works on getting you found on Google and in AI answers: drafts of posts, review replies and articles for you to approve, Google Maps and AI checks, review requests and website health. Essentials is $99 a month. Complete is $399 a month and adds a map of finished jobs on your website, without showing a customer’s house. Learn more at rankradius.io.',
       },
     ],
   },
