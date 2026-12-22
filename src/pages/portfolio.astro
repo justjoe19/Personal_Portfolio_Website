@@ -11,6 +11,7 @@ const filters = [
 	{ id: 'Website', label: 'Client Websites' },
 	{ id: 'Software', label: 'Custom Software' },
 	{ id: 'Product', label: 'Products' },
+	{ id: 'Concept', label: 'Concept Designs' },
 ];
 
 const itemListSchema = JSON.stringify({
@@ -47,7 +48,7 @@ const itemListSchema = JSON.stringify({
 					<span class="text-fade">Built for real</span> <span class="serif-accent text-gradient pr-2">local businesses.</span>
 				</h1>
 				<p class="mt-7 max-w-2xl text-[clamp(1.05rem,1.6vw,1.2rem)] leading-relaxed text-body">
-					Client websites, full-stack web applications, and software products I own and operate. Every project below was designed and hand-built from scratch in Mishawaka—no templates, no page builders.
+					Client websites, full-stack web applications, software products I own and operate, and clearly labeled concept designs. Every project below was designed and hand-built from scratch in Mishawaka—no templates, no page builders.
 				</p>
 				<div class="mt-8 flex flex-wrap gap-3">
 					<a href="/contact" class="btn-primary">Get a free website review</a>
@@ -181,7 +182,8 @@ const itemListSchema = JSON.stringify({
 	/* Filtering with :has() — no JavaScript. */
 	.work-list:has(#f-Website:checked) article:not([data-kind='Website']),
 	.work-list:has(#f-Software:checked) article:not([data-kind='Software']),
-	.work-list:has(#f-Product:checked) article:not([data-kind='Product']) {
+	.work-list:has(#f-Product:checked) article:not([data-kind='Product']),
+	.work-list:has(#f-Concept:checked) article:not([data-kind='Concept']) {
 		display: none;
 	}
 </style>

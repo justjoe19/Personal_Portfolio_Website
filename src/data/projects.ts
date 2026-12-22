@@ -1,7 +1,7 @@
 export interface Project {
   slug: string;
   name: string;
-  kind: 'Website' | 'Software' | 'Product';
+  kind: 'Website' | 'Software' | 'Product' | 'Concept';
   sector: string;
   locationTag?: string;
   outcomePill?: string;
@@ -278,5 +278,31 @@ export const projects: Project[] = [
     linkLabel: 'Try the free tool',
     external: false,
     industry: 'restaurants',
+  },
+  {
+    slug: 'oakmere-haven',
+    name: 'Oakmere Haven Church',
+    kind: 'Concept',
+    sector: 'Church website demo (fictional congregation)',
+    locationTag: 'Concept Design',
+    outcomePill: 'Demo Site',
+    summary:
+      'A concept website for a fictional church, showing how sermons, events, and first-visit information can live in one warm, fast, mobile-friendly site.',
+    challenge:
+      'Visitors want service times and directions quickly, while members look for sermons and upcoming events, and church staff need content that is easy to keep current.',
+    solution:
+      'An editorial-style site with a searchable sermon archive, event and blog pages, and a clear path to plan a visit. Content lives in structured files that can be connected to an editing dashboard.',
+    highlights: [
+      'Sermon archive with search and speaker and media filters',
+      'Event, blog, and staff pages built from structured content',
+      'Mobile-first layout with a clear Plan a Visit path',
+    ],
+    stack: ['Church website', 'Sermon search', 'Events & blog', 'Mobile-first'],
+    image: '/assets/work/oakmere.webp',
+    width: 1600,
+    height: 1000,
+    href: 'https://oakmere.michiana.dev',
+    linkLabel: 'View the demo',
+    external: true,
   },
 ];
