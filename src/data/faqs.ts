@@ -20,7 +20,7 @@ export const gbpFaq: FaqItem = {
 export const answerRadiusFaqs: FaqItem[] = [
   {
     q: 'What is AnswerRadius?',
-    a: `AnswerRadius is an AI receptionist I built and run for small businesses, available as an optional add-on. It answers your business line 24/7 in English and Spanish, takes messages from new customers, connects real emergencies to your phone, ends robocalls and sales pitches, and sends you the details of every call by text and email. You can hear it yourself by calling the demo line at ${answerRadius.demoPhone}, or learn more at answerradius.io.`,
+    a: `AnswerRadius is an AI receptionist I built and run for small businesses, available as an optional add-on. It answers your business line 24/7 in English and Spanish, takes messages from new customers, connects real emergencies to your phone, ends robocalls and sales pitches, and sends you the details of every call by phone alert and email. You can hear it yourself by calling the demo line at ${answerRadius.demoPhone}, or learn more at answerradius.io.`,
   },
   {
     q: 'How much does AnswerRadius cost?',

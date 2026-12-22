@@ -32,7 +32,7 @@ I wrote about the [general cost of a missed call](/blog/what-a-missed-call-costs
 
 **Use voicemail with a fast callback routine.** It's the cheapest option. Block out time every two hours to return messages in order, and say so in your greeting.
 
-**Use an AI receptionist.** A service like [AnswerRadius](/products), which I built and run, answers every call at once, however many come in, in English and Spanish. It takes a message, texts and emails you the details, and connects true emergencies to your phone right away. Because it answers many calls at the same time, a storm surge doesn't push callers to voicemail. It doesn't replace your judgment on the job, but it makes sure every caller is captured and the real emergencies reach you.
+**Use an AI receptionist.** A service like [AnswerRadius](/products), which I built and run, answers every call at once, however many come in, in English and Spanish. It takes a message, sends you the details by phone alert and email, and connects true emergencies to your phone right away. Because it answers many calls at the same time, a storm surge doesn't push callers to voicemail. It doesn't replace your judgment on the job, but it makes sure every caller is captured and the real emergencies reach you.
 
 ## After the storm
 

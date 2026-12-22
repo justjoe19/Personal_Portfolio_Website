@@ -22,7 +22,7 @@
 | **Custom Websites & Software** | Quoted after consultation | Milestone-based | Self-editable CMS websites, interactive restaurant menus & online ordering, booking systems, role-based client portals, and custom web applications. |
 | **Hosting & Maintenance (Optional)** | $100/month | Ongoing | SSL security, automated backups, and up to 1 hour per month of content/photo/hours updates handled directly by Joe Hollenbach. |
 | **Google Business Profile Setup (Standalone)** | $350 one-time | 1 week | Complete one-time setup, category/service/area optimization, and handoff guide (no ongoing monthly retainer). |
-| **AnswerRadius (AI Phone Answering Add-On)** | $300/month, one-time $500 setup, first week free | Ongoing (optional) | AI receptionist (`https://answerradius.io`) that answers business calls 24/7 in English and Spanish, takes messages, connects emergencies to the owner's phone, ends robocalls, and sends each call's details by text and email. 400 call minutes included. Demo line: (574) 406-1554 (U.S. callers). |
+| **AnswerRadius (AI Phone Answering Add-On)** | $300/month, one-time $500 setup, first week free | Ongoing (optional) | AI receptionist (`https://answerradius.io`) that answers business calls 24/7 in English and Spanish, takes messages, connects emergencies to the owner's phone, ends robocalls, and sends each call's details by phone alert and email. 400 call minutes included. Demo line: (574) 406-1554 (U.S. callers). |
 | **RankRadius (Software Add-On)** | $99/month (Essentials) or $399/month (Complete) | Ongoing (optional) | Software (`https://rankradius.io`): Google posts and review replies you approve, Maps rank, AI visibility and website checks; Complete adds a job map. |
 
 ---

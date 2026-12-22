@@ -27,7 +27,7 @@ Then multiply by four for a monthly figure. The result is a rough estimate, not 
 
 **3. Hiring or scheduling someone to answer.** This is the most personal option, and for a busy office it may be the right one. It's also the most expensive way to cover nights, weekends, and holidays.
 
-**4. An AI receptionist.** A service like AnswerRadius, which I built and run, answers your business line around the clock, in English and Spanish. It takes a message, sends you the details of each call by text and email, and connects true emergencies to your phone. It also ends robocalls and sales pitches politely, so you only hear about the calls that matter. You can try it yourself on the demo line listed on the [services page](/services#answerradius).
+**4. An AI receptionist.** A service like AnswerRadius, which I built and run, answers your business line around the clock, in English and Spanish. It takes a message, sends you the details of each call by phone alert and email, and connects true emergencies to your phone. It also ends robocalls and sales pitches politely, so you only hear about the calls that matter. You can try it yourself on the demo line listed on the [services page](/services#answerradius).
 
 An AI receptionist isn't a person, and some callers will always prefer talking to one. The calls are recorded and callers are told they're talking to an AI, so it's worth being upfront about that with your customers. For many small businesses, though, the real alternative isn't a human answering service. It's the voicemail nobody leaves a message on.
 

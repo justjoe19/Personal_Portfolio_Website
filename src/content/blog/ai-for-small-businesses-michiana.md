@@ -21,7 +21,7 @@ Most local businesses get the most value from the first two.
 
 ## Four places AI earns its keep
 
-**1. Answering the phone.** If you miss calls on job sites or after hours, an AI receptionist can answer, take a message, and tell you about it right away. I built [AnswerRadius](/products) for this. It answers in English and Spanish, connects real emergencies to your phone, and sends you each call by text and email. I wrote a separate piece on [what a missed call really costs](/blog/what-a-missed-call-costs-a-local-business/) if you want to put a number on it first.
+**1. Answering the phone.** If you miss calls on job sites or after hours, an AI receptionist can answer, take a message, and tell you about it right away. I built [AnswerRadius](/products) for this. It answers in English and Spanish, connects real emergencies to your phone, and sends you each call by phone alert and email. I wrote a separate piece on [what a missed call really costs](/blog/what-a-missed-call-costs-a-local-business/) if you want to put a number on it first.
 
 **2. Replying to reviews.** Writing a thoughtful reply to every review takes time most owners don't have. AI can draft one in seconds, and you read it, change what you want, and post it. You can try my free [AI Review Responder](/review-responder) with no sign-up.
 

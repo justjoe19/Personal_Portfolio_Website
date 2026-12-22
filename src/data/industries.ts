@@ -4,7 +4,7 @@ import { answerRadius } from './answerradius';
 /** The AnswerRadius add-on callout, worded for each type of business. */
 const answerRadiusAddon = (title: string, intro: string) => ({
   title,
-  desc: `${intro} AnswerRadius answers your business line 24/7 in English and Spanish, takes a message, and sends you every call by text and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
+  desc: `${intro} AnswerRadius answers your business line 24/7 in English and Spanish, takes a message, and sends you every call by phone alert and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
   href: answerRadius.url,
   linkLabel: 'Visit answerradius.io',
 });
@@ -94,7 +94,7 @@ export const industries: Record<string, Industry> = {
     addons: [
       {
         title: 'Optional add-on for crews that miss calls: AnswerRadius',
-        desc: `AnswerRadius is an AI receptionist that answers your business line 24/7 in English and Spanish, takes messages, connects real emergencies to your phone, and sends you every lead by text and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
+        desc: `AnswerRadius is an AI receptionist that answers your business line 24/7 in English and Spanish, takes messages, connects real emergencies to your phone, and sends you every lead by phone alert and email. Call the demo line at ${answerRadius.demoPhone} to hear it.`,
         href: 'https://answerradius.io',
         linkLabel: 'Visit answerradius.io',
       },
