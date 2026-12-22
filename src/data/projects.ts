@@ -301,7 +301,7 @@ export const projects: Project[] = [
     image: '/assets/work/oakmere.webp',
     width: 1600,
     height: 1000,
-    href: 'https://oakmere.michiana.dev',
+    href: 'https://oakmere-haven.netlify.app',
     linkLabel: 'View the demo',
     external: true,
   },
