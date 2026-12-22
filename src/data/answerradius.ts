@@ -19,6 +19,6 @@ export const answerRadius = {
     return `AnswerRadius is $${this.monthlyPrice} per month with ${this.includedMinutes} call minutes included, plus a one-time $${this.setupFee} setup fee. The first week is free. It works with the phone number you already have, so customers keep calling the same number.`;
   },
   get offerDescription() {
-    return `Optional AI receptionist that answers business calls 24/7 in English and Spanish, takes messages, connects emergencies, and sends each call's details by text and email. $${this.monthlyPrice}/month with ${this.includedMinutes} minutes included; first week free.`;
+    return `Optional AI receptionist that answers business calls 24/7 in English and Spanish, takes messages, connects emergencies, and sends each call's details by phone alert and email. $${this.monthlyPrice}/month with ${this.includedMinutes} minutes included; first week free.`;
   },
 };

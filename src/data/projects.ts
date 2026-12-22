@@ -180,14 +180,14 @@ export const projects: Project[] = [
     challenge:
       'Small businesses lose jobs every time a call goes to voicemail, especially after hours or while the owner is on a job. Callers rarely leave a message, and they usually call the next company on the list.',
     solution:
-      'AnswerRadius answers the business’s existing phone number on the first ring in English and Spanish, asks the questions the owner would ask, and texts and emails the details of each real lead. True emergencies are connected live to the owner’s phone, and robocalls and sales pitches are ended politely.',
+      'AnswerRadius answers the business’s existing phone number on the first ring in English and Spanish, asks the questions the owner would ask, and sends a phone alert and an email with the details of each real lead. True emergencies are connected live to the owner’s phone, and robocalls and sales pitches are ended politely.',
     highlights: [
       'Answers every call day or night, in English and Spanish',
       'Real emergencies are connected live to the owner’s phone with a short briefing',
-      'Leads arrive as a text and an email, and can be added to the business’s CRM',
+      'Leads arrive as a phone alert and an email, and can be added to the business’s CRM',
       'A public demo line anyone can call to hear it before signing up',
     ],
-    stack: ['AI Phone Answering', 'Emergency Call Transfer', 'English & Spanish', 'Lead Alerts by Text & Email'],
+    stack: ['AI Phone Answering', 'Emergency Call Transfer', 'English & Spanish', 'Phone & Email Lead Alerts'],
     image: '/assets/work/answerradius.webp',
     width: 1600,
     height: 1000,
@@ -208,7 +208,7 @@ export const projects: Project[] = [
     challenge:
       'Local business owners rarely have time to post to Google, answer reviews, check where they show up, or put their recent work on their website.',
     solution:
-      'A portal that drafts Google Business Profile posts, review replies and website articles, checks Google Maps positions and what Claude and ChatGPT answer, watches the website and Google listing, and suggests places to get listed. On the Complete plan, finished jobs from Albi, Zapier, Make, or the portal become write-ups on a neighborhood map with matching 5-star reviews. Nothing is published without the owner’s approval.',
+      'A portal that drafts Google Business Profile posts, review replies and website articles, checks Google Maps positions and what Claude and ChatGPT answer, watches the website and Google listing, and suggests places to get listed. On the Complete plan, finished jobs from a CRM, Zapier, Make, or the portal become write-ups on a neighborhood map with matching 5-star reviews. Nothing is published without the owner’s approval.',
     highlights: [
       'Google posts, review replies and articles drafted for the owner to approve',
       'Google Maps rank checks and a map grid, with ranking drop alerts',
