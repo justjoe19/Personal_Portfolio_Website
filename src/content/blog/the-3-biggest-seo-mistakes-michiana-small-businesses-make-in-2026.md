@@ -2,7 +2,7 @@
 title: The 3 Biggest Local SEO Mistakes Michiana Small Businesses Make
 seoTitle: "3 Local SEO Mistakes Michiana Businesses Make"
 pubDate: 2026-05-13T18:18:00.000-04:00
-updatedDate: 2026-09-26T09:00:00.000-04:00
+updatedDate: 2026-12-25T09:00:00.000-05:00
 description: "Not showing up in local search? The three local SEO mistakes I see most from South Bend, Mishawaka, and Elkhart businesses, and how to fix each one."
 heroImage: /assets/blg.webp
 heroImageAlt: A laptop displaying a blog post titled "The 3 Biggest SEO Mistakes Michiana Small Businesses Make in 2026" alongside a perfect 100 Core Web Vitals score
@@ -48,7 +48,7 @@ Google ranks *pages*, not websites. A single page can't be the best answer for "
 
 For businesses that serve several towns, a dedicated page for each main service area helps too — as long as each one says something genuinely useful about working in that area, rather than the same text with the city name swapped.
 
-This is the problem [RankRadius](https://rankradius.io) was built to solve at scale. It turns the jobs a field-service company already completes into short, neighborhood-specific write-ups on the company's own website — real, local proof that you work in the areas people are searching from.
+If keeping up with this sounds like a lot, it's part of what I built [RankRadius](https://rankradius.io) for. It drafts website articles, Google posts and review replies for you to approve, checks your website and Google listing, and shows where you come up in Google Maps and AI answers. If you work at customers' locations, the Complete plan can also put your finished jobs on a map on your own website, as local proof of the areas you work in.
 
 ## Mistake 3: Collecting reviews, but not using them
 
