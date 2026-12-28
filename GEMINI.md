@@ -69,6 +69,7 @@ Always show AnswerRadius above or before RankRadius, on every page, list, menu, 
 ---
 
 ## 5. Deployment
+- **Release only when Joe says.** Merging or pushing to `main` goes straight to production. Work on a branch, and ask first; approval covers that change only.
 - **Platform:** Netlify.
 - **Identity:** Use Netlify Identity for CMS/Admin access.
 - **Forms:** Ensure `data-netlify="true"` is present on the hidden detector form in `Layout.astro`.
