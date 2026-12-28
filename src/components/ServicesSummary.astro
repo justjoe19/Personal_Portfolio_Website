@@ -68,7 +68,7 @@ const items: { num: string; title: string; price: string; desc: string; href: st
 				<li>
 					<a href={i.href} {...(i.external ? { target: '_blank', rel: 'noopener' } : {})} class="spotlight card reveal group flex h-full flex-col p-6">
 						<div class="flex items-center justify-between gap-2">
-							<span class="text-xs text-muted">{i.num}{i.ai && <span class="ml-2 rounded-full bg-leaf/12 px-2 py-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-leaf">AI product</span>}</span>
+							<span class="text-xs text-muted">{i.num}{i.ai && ' '}{i.ai && <span class="ml-1 rounded-full bg-leaf/12 px-2 py-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-leaf">AI product</span>}</span>
 							<span class="rounded-full border border-line bg-sand px-2.5 py-0.5 text-[0.68rem] font-medium text-accent">{i.price}</span>
 						</div>
 						<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink group-hover:text-sky">{i.title}</h3>
