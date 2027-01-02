@@ -7,6 +7,7 @@ const widths: Record<string, number> = {
   '/assets/work/sebaspros.webp': 1600,
   '/assets/work/answerradius.webp': 1600,
   '/assets/work/rankradius.webp': 1600,
+  '/assets/work/carbjar.webp': 1600,
   '/assets/work/review-responder.webp': 1600,
   '/assets/183028.webp': 1024,
   '/assets/blg.webp': 1024,
