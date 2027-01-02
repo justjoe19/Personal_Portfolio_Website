@@ -226,6 +226,33 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: 'carbjar',
+    name: 'CarbJar',
+    kind: 'Product',
+    sector: 'Free keto tracker',
+    locationTag: 'Michiana Dev Software Platform',
+    outcomePill: 'Free to Use',
+    summary:
+      'A free keto tracker I designed, built, and run: a food diary with barcode scanning, keto plans, recipes, a meal planner, and weight tracking.',
+    challenge:
+      'Tracking carbs means knowing what is in each food, at the shelf as well as at the table, and planning meals so dinner is already decided.',
+    solution:
+      'A web app that installs to a phone’s home screen. People log meals or scan a barcode, follow daily numbers from their plan, fill a week with recipes, and turn it into a shopping list. It is free, with no subscription and nothing locked.',
+    highlights: [
+      'Barcode scanning with the phone’s camera',
+      'Meal planner that builds a shopping list',
+      'Weight and measurement tracking',
+      'People can download or delete their data at any time',
+    ],
+    stack: ['Web app', 'Barcode scanning', 'Private user accounts', 'Installs on phones'],
+    image: '/assets/work/carbjar.webp',
+    width: 1600,
+    height: 1000,
+    href: 'https://carbjar.com',
+    linkLabel: 'Visit carbjar.com',
+    external: true,
+  },
+  {
     slug: 'hsc-portal',
     name: 'HSC Portal',
     kind: 'Software',
